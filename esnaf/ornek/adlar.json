@@ -4,6 +4,11 @@
 "f": "1 Smile Pilates",
 "s": "Gebze"
 },
+"11-20-sport-center-ortahisar": {
+"c": "Trabzon",
+"f": "11 20 Sport Center",
+"s": "Ortahisar"
+},
 "23-pilates-studio-kagithane": {
 "c": "İstanbul",
 "f": "23 Pilates Studio",
@@ -774,6 +779,11 @@
 "f": "Cadde 35 Pilates Training",
 "s": "Karşıyaka"
 },
+"cag-pilates-studio-palandoken": {
+"c": "Erzurum",
+"f": "Çağ Pılates Studıo",
+"s": "Palandöken"
+},
 "cagatay-teknik-kombi-klima-narlidere": {
 "c": "İzmir",
 "f": "Çağatay Teknik -kombi&klima",
@@ -1314,6 +1324,11 @@
 "f": "Eylül Özkan Pilates Studio",
 "s": "Bornova"
 },
+"fabric-gym-studio-ortahisar": {
+"c": "Trabzon",
+"f": "Fabrıc Gym Studıo",
+"s": "Ortahisar"
+},
 "fabula-pilates-studio-corlu": {
 "c": "Tekirdağ",
 "f": "Fabula Pilates Studio",
@@ -1388,6 +1403,11 @@
 "c": "İzmir",
 "f": "Fıt And Art Studıo",
 "s": "Menderes"
+},
+"fit-arch-studio-pilates-and-yomra": {
+"c": "Trabzon",
+"f": "Fit Arch Studio Pilates And",
+"s": "Yomra"
 },
 "fit-body-training-pilates-buyukcekmece": {
 "c": "İstanbul",
@@ -1488,6 +1508,11 @@
 "c": "İstanbul",
 "f": "Fizyoaden Güneşli Pilates",
 "s": "Bağcılar"
+},
+"fizyocore-ortahisar": {
+"c": "Trabzon",
+"f": "Fizyocore",
+"s": "Ortahisar"
 },
 "fizyoflex-pilates-studio-yenimahalle": {
 "c": "Ankara",
@@ -2359,6 +2384,11 @@
 "f": "Kuloğlu Kombi Bakımı",
 "s": "İzmit"
 },
+"kuvars-aktif-yasam-pilates-ortahisar": {
+"c": "Trabzon",
+"f": "Kuvars Aktif Yaşam | Pilates",
+"s": "Ortahisar"
+},
 "kuzey-yakasi-pilates-studyo-basaksehir": {
 "c": "İstanbul",
 "f": "Kuzey Yakası Pilates Stüdyo",
@@ -2423,6 +2453,11 @@
 "c": "İstanbul",
 "f": "Liba Pilates ve Yoga Studio",
 "s": "Üsküdar"
+},
+"lider-spor-merkezi-ortahisar": {
+"c": "Trabzon",
+"f": "Lider Spor Merkezi",
+"s": "Ortahisar"
 },
 "life-form-aletli-pilates-gebze": {
 "c": "Kocaeli",
@@ -3554,6 +3589,11 @@
 "f": "Plus Pilates Studio",
 "s": "Karabağlar"
 },
+"poisem-pilates-palandoken": {
+"c": "Erzurum",
+"f": "Poısem Pilates",
+"s": "Palandöken"
+},
 "polat-teknik-beyaz-esya-golcuk": {
 "c": "Kocaeli",
 "f": "Polat Teknik- Beyaz Eşya",
@@ -3904,6 +3944,11 @@
 "f": "Sendi Pilates Butik Stüdyo",
 "s": "Pendik"
 },
+"senlife-pilates-studio-akcaabat": {
+"c": "Trabzon",
+"f": "Senlife Pilates Studio",
+"s": "Akçaabat"
+},
 "sensei-pilates-beykoz": {
 "c": "İstanbul",
 "f": "Sensei Pilates",
@@ -3963,6 +4008,11 @@
 "c": "Denizli",
 "f": "Shadow Pilates Studio",
 "s": "Denizli Merkezefendi"
+},
+"shanti-kadin-studyo-yomra": {
+"c": "Trabzon",
+"f": "Shanti Kadın Studyo",
+"s": "Yomra"
 },
 "she-body-pilates-studio-buca": {
 "c": "İzmir",
@@ -4058,6 +4108,11 @@
 "c": "İstanbul",
 "f": "Smeda Pilates Studio",
 "s": "Bayrampaşa"
+},
+"snow-pilates-erzurum-yakutiye": {
+"c": "Erzurum",
+"f": "Snow Pilates Erzurum",
+"s": "Yakutiye"
 },
 "so-chill-pilates-studio-kecioren": {
 "c": "Ankara",
@@ -4323,6 +4378,11 @@
 "c": "İstanbul",
 "f": "The Elisa Studio",
 "s": "Beşiktaş"
+},
+"the-gym-ortahisar": {
+"c": "Trabzon",
+"f": "The Gym",
+"s": "Ortahisar"
 },
 "the-movement-cihangir-beyoglu": {
 "c": "İstanbul",
