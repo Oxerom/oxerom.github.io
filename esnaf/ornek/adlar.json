@@ -319,6 +319,11 @@
 "f": "Asu Sports Studio",
 "s": "Gaziemir"
 },
+"atalante-studio-karesi": {
+"c": "Balıkesir",
+"f": "Atalante Studio",
+"s": "Karesi"
+},
 "atasehir-shine-pilates-studio-atasehir": {
 "c": "İstanbul",
 "f": "Ataşehir Shine Pilates Studio",
@@ -443,6 +448,11 @@
 "c": "İzmir",
 "f": "Balance Fit Wellness Studio",
 "s": "Balçova"
+},
+"bang-fitness-edremit": {
+"c": "Balıkesir",
+"f": "Bang Fitness",
+"s": "Edremit"
 },
 "barba-pilates-wellness-studio-bati-atasehir": {
 "c": "İstanbul",
@@ -578,6 +588,11 @@
 "c": "İstanbul",
 "f": "Beylikdüzü Lotus Pilates",
 "s": "Beylikdüzü"
+},
+"bg-pilates-studio-edremit": {
+"c": "Balıkesir",
+"f": "BG Pilates Studio",
+"s": "Edremit"
 },
 "bi-pilates-gaziosmanpasa": {
 "c": "İstanbul",
@@ -829,6 +844,11 @@
 "f": "Çapa Pilates",
 "s": "Fatih"
 },
+"carpe-diem-plates-studio-altieylul": {
+"c": "Balıkesir",
+"f": "Carpe Diem Plates Studio",
+"s": "Altıeylül"
+},
 "cavus-ticaret-sultangazi": {
 "c": "İstanbul",
 "f": "Çavuş Ticaret",
@@ -933,6 +953,11 @@
 "c": "İstanbul",
 "f": "Cove Coffee&pilates",
 "s": "Kağıthane"
+},
+"d-f-era-pilates-studyo-altieylul": {
+"c": "Balıkesir",
+"f": "D&f Era Pilates Stüdyo",
+"s": "Altıeylül"
 },
 "d-pilates-studio-ni-lufer": {
 "c": "Bursa",
@@ -1294,6 +1319,11 @@
 "f": "Eskişehir Aura Pilates",
 "s": "Tepebaşı"
 },
+"esra-kara-fit-form-pilates-edremit": {
+"c": "Balıkesir",
+"f": "Esra Kara Fit Form Pilates",
+"s": "Edremit"
+},
 "esra-yildirim-pilates-studyo-derince": {
 "c": "Kocaeli",
 "f": "Esra Yıldırım Pilates Stüdyo",
@@ -1308,6 +1338,11 @@
 "c": "Ankara",
 "f": "Eva Pilates Studio",
 "s": "Çankaya"
+},
+"evoluti10-spor-salonu-altieylul": {
+"c": "Balıkesir",
+"f": "Evoluti10 Spor Salonu",
+"s": "Altıeylül"
 },
 "exodus-pilates-atasehir": {
 "c": "İstanbul",
@@ -1383,6 +1418,21 @@
 "c": "İstanbul",
 "f": "Figo Pilates",
 "s": "Eyüpsultan"
+},
+"fika-pilates-karesi": {
+"c": "Balıkesir",
+"f": "Fika Pilates",
+"s": "Karesi"
+},
+"fil-pilates-studio-karesi": {
+"c": "Balıkesir",
+"f": "Fil Pilates Studio",
+"s": "Karesi"
+},
+"fiore-yoga-pilates-bandirma": {
+"c": "Balıkesir",
+"f": "Fiore Yoga& Pilates",
+"s": "Bandırma"
 },
 "fire-pilates-studio-visnelik-odunpazari": {
 "c": "Eskişehir",
@@ -1894,6 +1944,11 @@
 "f": "Güven Teknik Servis Beyaz Eşya",
 "s": "Küçükçekmece"
 },
+"gymnasium-edremit-spor-merkezi-edremit": {
+"c": "Balıkesir",
+"f": "Gymnasium Edremit Spor Merkezi",
+"s": "Edremit"
+},
 "h-e-pilates-golbasi-golbasi": {
 "c": "Ankara",
 "f": "H&E Pilates Gölbaşı",
@@ -2083,6 +2138,11 @@
 "c": "İzmir",
 "f": "İlknur Uğur",
 "s": "Çiğli"
+},
+"inci-pilates-studio-bandirma": {
+"c": "Balıkesir",
+"f": "İnci Pilates Studio",
+"s": "Bandırma"
 },
 "inegol-pera-pilates-studio-inegol": {
 "c": "Bursa",
@@ -2404,6 +2464,11 @@
 "f": "L’étoile Pilates",
 "s": "Tepebaşı"
 },
+"ladies10-pilates-studio-edremit": {
+"c": "Balıkesir",
+"f": "Ladies10 Pilates Studio",
+"s": "Edremit"
+},
 "larisa-pilates-golcuk": {
 "c": "Kocaeli",
 "f": "Larisa Pilates",
@@ -2588,6 +2653,11 @@
 "c": "İstanbul",
 "f": "Luvias Pilates Stüdyo",
 "s": "Esenler"
+},
+"m2-pilates-studio-altieylul": {
+"c": "Balıkesir",
+"f": "M2 Pilates Studio",
+"s": "Altıeylül"
 },
 "maestro-pilates-performance-osmangazi": {
 "c": "Bursa",
@@ -2783,6 +2853,11 @@
 "c": "Ankara",
 "f": "Misss Pilates Studio",
 "s": "Yenimahalle"
+},
+"mod-pilates-studio-altinoluk-sokak-no-4": {
+"c": "Balıkesir",
+"f": "MOD Pilates Studio Altınoluk",
+"s": "sokak No:4"
 },
 "moena-pilates-cayirova": {
 "c": "Kocaeli",
@@ -3014,10 +3089,20 @@
 "f": "Nilayspilatesstudio",
 "s": "Çankaya"
 },
+"nilufer-zar-fonksiyonel-tip-edremit": {
+"c": "Balıkesir",
+"f": "Nilüfer Zar Fonksiyonel Tıp",
+"s": "Edremit"
+},
 "nimbus-pilates-bayrampasa": {
 "c": "İstanbul",
 "f": "Nimbus Pilates",
 "s": "Bayrampaşa"
+},
+"nisa-pilates-studyo-bandirma": {
+"c": "Balıkesir",
+"f": "Nisa Pilates Stüdyo",
+"s": "Bandırma"
 },
 "niss-pilates-training-studio-yildirim": {
 "c": "Bursa",
@@ -3033,6 +3118,11 @@
 "c": "Bursa",
 "f": "Nka Pilates",
 "s": "Osmangazi̇"
+},
+"no-23-sports-club-bandirma": {
+"c": "Balıkesir",
+"f": "No:23 Sports Club",
+"s": "Bandırma"
 },
 "no-4-pilates-studio-mamak": {
 "c": "Ankara",
@@ -3218,6 +3308,11 @@
 "c": "İzmir",
 "f": "Özgün Teknik-Kombi",
 "s": "Karşıyaka"
+},
+"ozlem-gorgu-pilates-studio-bandirma": {
+"c": "Balıkesir",
+"f": "Özlem Görgü Pilates Studio",
+"s": "Bandırma"
 },
 "ozlem-yigit-studio-bafra": {
 "c": "Samsun",
@@ -3574,6 +3669,11 @@
 "f": "Pilatopia Pilates Studio",
 "s": "Pendik"
 },
+"pinkup-fitness-center-bandirma": {
+"c": "Balıkesir",
+"f": "Pinkup Fitness Center",
+"s": "Bandırma"
+},
 "platen-kombi-servis-etimesgut": {
 "c": "Ankara",
 "f": "Platen Kombi Servis",
@@ -3679,6 +3779,11 @@
 "f": "Re-Form Pilates",
 "s": "Eyüpsultan"
 },
+"ref-studio-altieylul": {
+"c": "Balıkesir",
+"f": "Ref Studio",
+"s": "Altıeylül"
+},
 "refhome-pilates-private-studio-corlu": {
 "c": "Tekirdağ",
 "f": "Refhome Pilates Private Studio",
@@ -3708,6 +3813,11 @@
 "c": "Ankara",
 "f": "Reviva Pilates Studio",
 "s": "Gölbaşı"
+},
+"rima-fit-karesi": {
+"c": "Balıkesir",
+"f": "Rima FİT",
+"s": "Karesi"
 },
 "rise-pilates-tepebasi": {
 "c": "Eskişehir",
@@ -3823,6 +3933,11 @@
 "c": "İstanbul",
 "f": "Sancaktepe Kombi Tamir Bakim",
 "s": "Sancaktepe"
+},
+"sant-studio-altieylul": {
+"c": "Balıkesir",
+"f": "Santè Studio",
+"s": "Altıeylül"
 },
 "sante-pilates-arnavutkoy": {
 "c": "İstanbul",
@@ -3984,6 +4099,11 @@
 "f": "Sevgi Can Pilates Studyo",
 "s": "Üsküdar"
 },
+"sevilayavcipilatesstudio-edremit": {
+"c": "Balıkesir",
+"f": "Sevilayavcipilatesstudio",
+"s": "Edremit"
+},
 "sevinc-pilates-studio-corlu": {
 "c": "Tekirdağ",
 "f": "Sevinç Pilates Studio",
@@ -4139,6 +4259,11 @@
 "f": "Soho Fizyoterapi & Pilates",
 "s": "Tuzla"
 },
+"soil-private-studio-edremit": {
+"c": "Balıkesir",
+"f": "Soil Private Studio",
+"s": "Edremit"
+},
 "sole-private-training-studio-narlidere": {
 "c": "İzmir",
 "f": "Sole Private Training Studio",
@@ -4183,6 +4308,11 @@
 "c": "Denizli",
 "f": "Sportfiz Denizli | Reformer",
 "s": "Pamukkale"
+},
+"st-pilates-studio-sena-taran-edremit": {
+"c": "Balıkesir",
+"f": "St Pilates Studio Sena Taran",
+"s": "Edremit"
 },
 "stay-fit-pilates-kagithane-kagithane": {
 "c": "İstanbul",
