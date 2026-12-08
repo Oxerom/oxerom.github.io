@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sem Fit Pilates Stüdyosu · Samanlı, Yeşilyurt</title>
-<meta name="description" content="Sem Fit Pilates Stüdyosu: Samanlı, Yeşilyurt reformer ve mat pilates. Deneme dersi için formu doldurun.">
+<meta name="description" content="Sem Fit Pilates Stüdyosu: Samanlı, Yeşilyurt Reformer pilates ve fitness. İlk randevu için formu doldurun.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -95,6 +95,14 @@ h2{font-size:clamp(32px,4.2vw,52px);font-weight:800;letter-spacing:-.015em}
 .kaydirmali.sabit{height:auto;min-height:100svh}
 .kaydirmali.sabit .sahne{position:relative;height:auto;min-height:100svh;display:flex;align-items:flex-end}
 .kaydirmali.sabit video{display:none}
+/* 08.12: uzun alt yazıda içerik yukarı taşıp logo/menünün altına giriyordu → sığmazsa üstten başlasın, yazılar ekran boyuna göre küçülsün */
+.hero .kusak.bas,.kaydirmali.sabit .sahne{align-items:safe flex-end}
+@media (min-width:761px){
+  .hero .icerik{padding-top:calc(var(--demo-h,34px) + 120px)}
+  .kaydirmali h1{font-size:clamp(38px,min(5.4vw,8.5vh),76px)!important;max-width:24ch;margin:10px 0 12px}
+  .kaydirmali p.alt{font-size:clamp(16px,min(1.6vw,2.6vh),21px);max-width:54ch;margin-bottom:22px}
+  .kaydirmali .bilgi{margin-top:20px}
+}
 .kaydirmali.sabit .sabitgorsel{display:block}
 .kaydirmali.sabit .kusak.orta{display:none}
 .kaydirmali.sabit .kusak.bas{position:relative;inset:auto;width:100%;opacity:1;visibility:visible}
@@ -242,6 +250,7 @@ form .dugme{justify-self:start}
 footer{background:var(--koyu);color:var(--acik-soluk);margin-top:92px;padding:56px 0 120px;font-size:15px}
 footer .kap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:34px}
 footer b{color:#fff;font-size:17px;display:block;margin-bottom:10px}
+.iglink{display:inline-flex;align-items:center;font-weight:600;padding:4px 0}
 footer a{color:var(--acik)}
 footer .alt{grid-column:1/-1;border-top:1px solid #2E3938;padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
@@ -258,7 +267,8 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
 @media (max-width:760px){.logo img{height:50px}} .hero .kusak.bas .serit{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.75)} @media (min-width:761px){.kaydirmali h1{font-size:clamp(40px,5.4vw,76px)}.reformer{margin-top:26px}}
 </style>
 
-
+<style>/* bu sayfaya özel */
+@media (max-width:640px){ .ust .logo{max-height:36px !important;} .hero{padding-top:88px !important;} .hero h1{margin-top:16px !important;} }</style>
 </head>
 <body>
 <div class="demo">Bu sayfa Sem Fit Pilates Stüdyosu için hazırlanmış bir örnektir. Form şu an gerçek bir talep göndermez.</div>
@@ -274,7 +284,7 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
       <a href="#sss">SSS</a>
       <a href="#konum">Konum</a>
     </nav>
-    <a class="dugme cta" href="#deneme">Deneme dersi al</a>
+    <a class="dugme cta" href="#deneme">Randevu al</a>
   </div>
 </header>
 
@@ -298,12 +308,12 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
     <div class="ortu"></div>
     <div class="kusak bas" data-a="0" data-b="0.30">
   <div class="kap icerik">
-    <div class="serit">Reformer ve mat pilates · Samanlı</div>
+    <div class="serit">Reformer ve fitness · Samanlı</div>
     <h1>Sem Fit Pilates Stüdyosu</h1>
-    <p class="alt">İlk dersiniz deneme dersi. Seviyenize birlikte bakıp size uygun grubu seçiyoruz.</p>
+    <p class="alt">Başlamadan önce omurga analizi, yağ-kas ölçümü, fonksiyonel hareket analizi, kas gücü ve eklem açıklığı analizleri yaparak size uygun egzersiz programı çıkarıyoruz.</p>
     <div class="dugmeler">
-      <a class="dugme dolu" href="#deneme">Deneme dersi al</a>
-      <a class="dugme beyaz" href="https://wa.me/905050668990?text=Merhaba%2C%20deneme%20dersi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">WhatsApp'tan yazın</a>
+      <a class="dugme dolu" href="#deneme">Randevu al</a>
+      <a class="dugme beyaz" href="https://wa.me/905050668990?text=Merhaba%2C%20ilk%20randevu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">WhatsApp'tan yazın</a>
     </div>
     <div class="bilgi">
       <span><b>★ 4,6</b> · Google'da 172 yorum</span>
@@ -329,9 +339,9 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
 </div>
     
     
-    <div class="kusak orta" data-a="0.38" data-b="0.64"><div><div class="serit">Kadınlara özel</div><p class="buyuk">Pilates ve spor salonu yalnız kadınlara açık.</p></div></div>
+    <div class="kusak orta" data-a="0.38" data-b="0.64"><div><div class="serit">Kadınlara özel</div><p class="buyuk">Başlamadan önce omurga analizi, yağ-kas ölçümü, fonksiyonel hareket analizi, kas gücü ve eklem açıklığı analizleri yaparak size uygun egzersiz programı çıkarıyoruz.</p></div></div>
     
-    <div class="kusak orta" data-a="0.72" data-b="1"><div><div class="serit">Samanlı&#39;da</div><p class="buyuk">Hasanbey Caddesi No:248, Asil Apartmanı altı.</p><a class="dugme dolu" href="#deneme">Deneme dersi al</a></div></div>
+    <div class="kusak orta" data-a="0.72" data-b="1"><div><div class="serit">Hemen katıl</div><p class="buyuk">Kadınlara özel salonumuzda kardiyo egzersizleri ile kilo vermek, Reformer ile sıkılaşmak ve şekillenmek istiyorsan hemen gel, katıl bize.</p><a class="dugme dolu" href="#deneme">Randevu al</a></div></div>
     
 
     <div class="asagi" aria-hidden="true"><i></i></div>
@@ -359,16 +369,16 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
         <div class="foto"><img src="ders-reformer.jpg" alt="Reformer Pilates" loading="lazy"></div>
         <div class="ic">
           <h3>Reformer Pilates</h3>
-          <p>Reformer aletinde kadınlara özel grup dersi.</p>
+          <p>Yay direncini kas gücünüze, mevcut sağlık durumunuza ve deformitelerinize göre ayarlıyoruz: sarı hafif, mavi orta, yeşil ileri, kırmızı yoğun. Ders saatlerini sizin ve stüdyonun uygun olduğu gün ve saatlere göre esnetebiliyoruz ve mutlaka kişiye özel ders programı çıkarıyoruz.</p>
           <div class="tempo"><i class="h on"></i><i class="o on"></i><i class="y "></i> Tempo: Orta</div>
         </div>
       </article>
       
       <article class="ders">
-        <div class="foto"><img src="ders-mat.jpg" alt="Mat Pilates" loading="lazy"></div>
+        <div class="foto"><img src="ders-fitness.jpg" alt="Fitness" loading="lazy"></div>
         <div class="ic">
-          <h3>Mat Pilates</h3>
-          <p>Alet yok. Minder ve kendi vücut ağırlığınızla çalışırsınız.</p>
+          <h3>Fitness</h3>
+          <p>Fitness bölümümüzde kardiyo egzersizleri ile maksimum kalori harcayarak kilo vermenizi destekliyoruz.</p>
           <div class="tempo"><i class="h on"></i><i class="o "></i><i class="y "></i> Tempo: Hafif</div>
         </div>
       </article>
@@ -391,9 +401,7 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
     <div class="serit" style="color:var(--marka)">Nasıl işler</div>
     <h2>Üç adımda başlıyorsunuz</h2>
     <div class="adimlar" style="margin-top:40px">
-      <div class="adim"><div class="no">01</div><h3>Formu doldurun</h3><p>Adınızı, telefonunuzu ve size uyan gün ve saatleri yazıyorsunuz. İki dakika sürer.</p></div>
-      <div class="adim"><div class="no">02</div><h3>Sizi arıyoruz</h3><p>Gün ve saati birlikte belirliyoruz. Daha önce pilates yapıp yapmadığınızı soruyoruz.</p></div>
-      <div class="adim"><div class="no">03</div><h3>Deneme dersine geliyorsunuz</h3><p>Dersten sonra seviyenize uygun grubu birlikte seçiyoruz.</p></div>
+      <div class="adim"><div class="no">01</div><h3>Formu doldurun</h3><p>Adınızı, telefonunuzu ve size uyan gün ve saatleri yazıyorsunuz. İki dakika sürer.</p></div><div class="adim"><div class="no">02</div><h3>Sizi arıyoruz</h3><p>Gün ve saati birlikte belirliyoruz. Daha önce pilates yapıp yapmadığınızı soruyoruz.</p></div><div class="adim"><div class="no">03</div><h3>İlk randevunuza geliyorsunuz</h3><p>Görüşmeden sonra seviyenize uygun grubu birlikte seçiyoruz.</p></div>
     </div>
   </div>
 </section>
@@ -446,9 +454,7 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
     <div class="serit" style="color:var(--marka)">İlk gelişte</div>
     <h2>Gelmeden bilin</h2>
     <div class="ilk" style="margin-top:40px">
-      <div><b>Ne giymeli</b>Rahat bir kıyafet ve kaymaz çorap.</div>
-      <div><b>Ne zaman gelmeli</b>Dersten 10 dakika önce.</div>
-      <div><b>Bilmemiz gerekenler</b>Bel, boyun sorunu ya da hamilelik varsa formda yazın.</div>
+      <div><b>Ne giymeli</b>Rahat bir kıyafet ve kaymaz çorap.</div><div><b>Ne zaman gelmeli</b>Dersten 10 dakika önce.</div><div><b>Bilmemiz gerekenler</b>Bel, boyun sorunu ya da hamilelik varsa formda yazın.</div>
     </div>
   </div>
 </section>
@@ -458,11 +464,7 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
     <div class="serit" style="color:var(--marka)">SSS</div>
     <h2>Sık sorulanlar</h2>
     <div class="sss" style="margin-top:28px">
-      <details><summary>Daha önce hiç pilates yapmadım, olur mu?</summary><div class="c">Olur. İlk ders zaten deneme dersi: seviyenize birlikte bakıyoruz ve size uygun gruptan başlıyorsunuz.</div></details>
-      <details><summary>Ne giymem gerekiyor?</summary><div class="c">Rahat bir spor kıyafet ve kaymaz çorap yeterli. Ayakkabıyla derse girilmiyor.</div></details>
-      <details><summary>Fiyatlar ne kadar?</summary><div class="c">Ders paketlerini ve güncel fiyatları WhatsApp'tan sorabilirsiniz; aynı gün cevap alırsınız.</div></details>
-      <details><summary>Bel ya da boyun rahatsızlığım var, katılabilir miyim?</summary><div class="c">Formda belirtin; deneme dersinde eğitmen durumunuza bakarak hangi derslerin uygun olduğunu söyler. Gerekirse önce doktorunuza danışın.</div></details>
-      <details><summary>Randevuyu nasıl alıyorum?</summary><div class="c">Aşağıdaki deneme dersi formunu doldurun, sizi arayıp gün ve saati birlikte belirleyelim. İsterseniz WhatsApp'tan da yazabilirsiniz.</div></details>
+      <details><summary>Daha önce hiç pilates yapmadım, olur mu?</summary><div class="c">Olur. İlk randevunuzda seviyenize birlikte bakıyoruz ve size uygun gruptan başlıyorsunuz.</div></details><details><summary>Ne giymem gerekiyor?</summary><div class="c">Rahat bir spor kıyafet ve kaymaz çorap yeterli. Ayakkabıyla derse girilmiyor.</div></details><details><summary>Fiyatlar ne kadar?</summary><div class="c">Ders paketlerini ve güncel fiyatları WhatsApp&#39;tan sorabilirsiniz; aynı gün cevap alırsınız.</div></details><details><summary>Bel ya da boyun rahatsızlığım var, katılabilir miyim?</summary><div class="c">Formda belirtin; ilk randevuda eğitmen durumunuza bakarak hangi derslerin uygun olduğunu söyler. Gerekirse önce doktorunuza danışın.</div></details><details><summary>Randevuyu nasıl alıyorum?</summary><div class="c">Aşağıdaki randevu formunu doldurun, sizi arayıp gün ve saati birlikte belirleyelim. İsterseniz WhatsApp&#39;tan da yazabilirsiniz.</div></details>
     </div>
   </div>
 </section>
@@ -480,7 +482,7 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
       <h2>Nasıl gelinir</h2>
       <div class="harita" style="margin-top:26px">
         <iframe title="Sem Fit Pilates Stüdyosu harita" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Sem%20Fit%20Pilates%20St%C3%BCdyosu%2C%20Ye%C5%9Filyurt%2C%20Malatya&output=embed"></iframe>
-        <div><span>Samanlı Mahallesi Hasanbey Caddesi Asil Apartman Altı No.248/10, 44600 Yeşilyurt/Malatya</span><a class="dugme bos" href="https://www.google.com/maps/dir/?api=1&destination=Sem%20Fit%20Pilates%20St%C3%BCdyosu%2C%20Ye%C5%9Filyurt%2C%20Malatya">Yol tarifi al</a></div>
+        <div><span>Samanlı Mahallesi Hasanbey Caddesi Asil Apartman Altı No.248/10, 44600 Yeşilyurt/Malatya<br><a class="iglink" href="https://instagram.com/semfitclub" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg>semfitclub</a></span><a class="dugme bos" href="https://www.google.com/maps/dir/?api=1&destination=Sem%20Fit%20Pilates%20St%C3%BCdyosu%2C%20Ye%C5%9Filyurt%2C%20Malatya">Yol tarifi al</a></div>
       </div>
     </div>
   </div>
@@ -489,8 +491,8 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
 <section class="blok" id="deneme" style="padding-top:0">
   <div class="kap">
     <div class="formblok">
-      <div class="serit" style="color:var(--acik-soluk)">Deneme dersi</div>
-      <h2>Deneme dersi al</h2>
+      <div class="serit" style="color:var(--acik-soluk)">İlk randevu</div>
+      <h2>Randevu al</h2>
       <p class="giris">Formu doldurun, sizi arayalım.</p>
       <form id="form" novalidate>
         <label>Adınız<input name="ad" autocomplete="name" required></label>
@@ -505,7 +507,7 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
           <label><input type="radio" name="seviye" value="İlk kez"><span>İlk kez</span></label><label><input type="radio" name="seviye" value="Birkaç kez"><span>Birkaç kez</span></label><label><input type="radio" name="seviye" value="Düzenli"><span>Düzenli</span></label>
         </div></fieldset>
         <label class="tam">Not (isteğe bağlı)<textarea name="not" placeholder="Bilmemiz gereken bir sağlık durumu varsa yazın"></textarea></label>
-        <button class="dugme dolu tam" type="submit">Deneme dersi iste</button>
+        <button class="dugme dolu tam" type="submit">Randevu iste</button>
         <p class="tamam tam" id="tamam" role="status">Talebiniz bize ulaştı. Sizi arayıp gün ve saati birlikte belirleyeceğiz.</p>
       </form>
     </div>
@@ -515,15 +517,15 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
 
 <footer>
   <div class="kap">
-    <div><img class="altlogo" src="logo.png" alt=""><b>Sem Fit Pilates Stüdyosu</b>Samanlı Mahallesi Hasanbey Caddesi Asil Apartman Altı No.248/10, 44600 Yeşilyurt/Malatya<br><a href="tel:05050668990">0505 066 89 90</a><br><a href="https://instagram.com/semfitclub">Instagram: @semfitclub</a></div>
-    <div><b>Dersler</b>Reformer Pilates<br>Mat Pilates<br>Spor salonu</div>
+    <div><img class="altlogo" src="logo.png" alt=""><b>Sem Fit Pilates Stüdyosu</b>Samanlı Mahallesi Hasanbey Caddesi Asil Apartman Altı No.248/10, 44600 Yeşilyurt/Malatya<br><a href="tel:05050668990">0505 066 89 90</a><br><a class="iglink" href="https://instagram.com/semfitclub" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg>semfitclub</a></div>
+    <div><b>Dersler</b>Reformer Pilates<br>Fitness<br>Spor salonu</div>
     <div><b>Saatler</b>Pazartesi: 08:00–21:00<br>Salı: 08:00–21:00<br>Çarşamba: 08:00–21:00<br>Perşembe: 08:00–21:00<br>Cuma: 08:00–21:00<br>Cumartesi: 10:00–17:00<br>Pazar: Kapalı</div>
     <div class="alt"><span>© Sem Fit Pilates Stüdyosu</span><span>Site: <a href="https://instagram.com/esnaf_site">Esnaf Site</a></span></div>
   </div>
 </footer>
 
 <nav class="altbar" aria-label="Hızlı iletişim">
-  <a class="dugme dolu" href="#deneme">Deneme dersi al</a>
+  <a class="dugme dolu" href="#deneme">Randevu al</a>
   <a class="dugme bos" href="https://wa.me/905050668990" aria-label="WhatsApp">WhatsApp</a>
 </nav>
 
