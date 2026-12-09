@@ -76,6 +76,7 @@ h2{font-size:clamp(32px,4.2vw,52px);font-weight:800;letter-spacing:-.015em}
 
 /* ======= kaydırmalı video hero ======= */
 .kaydirmali{display:block;height:420vh;min-height:0;align-items:stretch;overflow:visible} /* overflow hidden yapışkan sahneyi bozar */
+.kaydirmali.uc{height:540vh}
 .kaydirmali .sahne{position:sticky;top:0;height:100svh;overflow:hidden;background:var(--koyu)}
 .kaydirmali video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
 .kaydirmali .kusak{position:absolute;inset:0;display:flex;opacity:0;visibility:hidden}
@@ -295,7 +296,7 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
 
 
 
-<section class="hero kaydirmali sabit" id="khero">
+<section class="hero kaydirmali sabit uc" id="khero">
   <div class="sahne">
     <video data-src="hero-video.mp4" poster="hero-video-poster.jpg" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
     
@@ -339,9 +340,11 @@ footer .altlogo{height:64px;width:auto;max-width:210px;object-fit:contain;border
 </div>
     
     
-    <div class="kusak orta" data-a="0.38" data-b="0.64"><div><div class="serit">2-5 kişilik grup</div><p class="buyuk">Küçük grupta reformer pilates. Eğitmen herkesle ilgilenir.</p></div></div>
+    <div class="kusak orta" data-a="0.34" data-b="0.52"><div><div class="serit">Uzman kadro</div><p class="buyuk">Fizyoterapist ve Cimnastik Federasyonu onaylı pilates antrenörlerimizle çalışıyoruz.</p></div></div>
     
-    <div class="kusak orta" data-a="0.72" data-b="1"><div><div class="serit">İlk ölçüm</div><p class="buyuk">Uzman ekibimiz ilk ders öncesi Tanita ve vücut ölçülerinizi alıyor ve sürece başlıyoruz.</p><a class="dugme dolu" href="#deneme">Randevu al</a></div></div>
+    <div class="kusak orta" data-a="0.58" data-b="0.76"><div><div class="serit">2-5 kişilik grup</div><p class="buyuk">Küçük grupta reformer pilates. Eğitmen herkesle ilgilenir.</p></div></div>
+    
+    <div class="kusak orta" data-a="0.82" data-b="1"><div><div class="serit">İlk ölçüm</div><p class="buyuk">Uzman ekibimiz ilk ders öncesi Tanita ve vücut ölçülerinizi alıyor ve sürece başlıyoruz.</p><a class="dugme dolu" href="#deneme">Randevu al</a></div></div>
     
 
     <div class="asagi" aria-hidden="true"><i></i></div>
