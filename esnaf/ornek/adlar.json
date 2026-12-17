@@ -379,6 +379,11 @@
 "f": "Asiya Pilates Studio",
 "s": "Yenimahalle"
 },
+"aslife-health-club-sivas-merkez": {
+"c": "Sivas",
+"f": "Aslife Health Club Sivas",
+"s": "Merkez"
+},
 "aslife-pilates-studio-eregli": {
 "c": "Konya",
 "f": "Aslife Pilates Studio",
@@ -829,6 +834,11 @@
 "f": "Bodyvita Pilates Studio",
 "s": "Güzelbahçe"
 },
+"bolvadin-terapilates-fizik-bolvadin": {
+"c": "Afyonkarahisar",
+"f": "Bolvadin Terapilates Fizik",
+"s": "Bolvadin"
+},
 "bonn-pilates-bakirkoy": {
 "c": "İstanbul",
 "f": "Bonn Pilates",
@@ -1079,6 +1089,11 @@
 "f": "Ceylan Kombi",
 "s": "Şişli"
 },
+"chakra-pilates-merkez": {
+"c": "Sivas",
+"f": "Chakra Pilates",
+"s": "Merkez"
+},
 "ci-studio-esenyurt": {
 "c": "İstanbul",
 "f": "Çi Studio",
@@ -1279,6 +1294,11 @@
 "f": "Dilan Şahin Pilates Studio",
 "s": "Mamak"
 },
+"dilanna-spor-studyo-elazig-merkez": {
+"c": "Elazığ",
+"f": "Dilanna Spor Stüdyo",
+"s": "Elazığ Merkez"
+},
 "dilara-bulbul-pilates-studio-buyukcekmece": {
 "c": "İstanbul",
 "f": "Dilara Bülbül Pilates Studio",
@@ -1308,6 +1328,11 @@
 "c": "İstanbul",
 "f": "Dinafit Pilates",
 "s": "Bayrampaşa"
+},
+"dinar-uzman-fizyoterapist-dinar": {
+"c": "Afyonkarahisar",
+"f": "Dinar Uzman Fizyoterapist",
+"s": "Dinar"
 },
 "disa-pilates-umraniye": {
 "c": "İstanbul",
@@ -1804,6 +1829,11 @@
 "f": "Fit-Me Pilates",
 "s": "Gebze"
 },
+"fit-studyo-merkez": {
+"c": "Sivas",
+"f": "Fit Stüdyo",
+"s": "Merkez"
+},
 "fit-vibes-pilates-umraniye": {
 "c": "İstanbul",
 "f": "Fit Vibes Pilates",
@@ -1999,6 +2029,11 @@
 "f": "Fizyot Spor Merkezi",
 "s": "Manavgat"
 },
+"fizyoterapist-duru-dogruer-afyonkarahisar-merkez": {
+"c": "Afyonkarahisar",
+"f": "Fizyoterapist Duru Doğruer",
+"s": "Afyonkarahisar Merkez"
+},
 "fizyoterapist-gizem-uyar-cankaya": {
 "c": "Ankara",
 "f": "Fizyoterapist Gizem Uyar |",
@@ -2163,6 +2198,11 @@
 "c": "Adana",
 "f": "Fzt Ezgi Doğan Pilates",
 "s": "Seyhan"
+},
+"fzt-hediye-sena-umut-elazig-merkez": {
+"c": "Elazığ",
+"f": "Fzt. Hediye Sena Umut",
+"s": "Elazığ Merkez"
 },
 "fzt-rumeysa-verep-beydilli-pursaklar": {
 "c": "Ankara",
@@ -2974,6 +3014,11 @@
 "f": "Körfez Teknik Servis",
 "s": "Derince"
 },
+"kovancilar-fizik-tedavi-kovancilar": {
+"c": "Elazığ",
+"f": "Kovancılar Fizik Tedavi",
+"s": "Kovancılar"
+},
 "koza-studyo-reformer-pilates-cukurova": {
 "c": "Adana",
 "f": "Koza Stüdyo Reformer Pilates",
@@ -3474,6 +3519,11 @@
 "f": "Merifiz Pilates",
 "s": "Gölbaşı"
 },
+"merve-kaya-pilates-studyo-elazig-merkez": {
+"c": "Elazığ",
+"f": "Merve Kaya Pilates Studyo",
+"s": "Elazığ Merkez"
+},
 "merve-koc-pilates-studio-carsamba": {
 "c": "Samsun",
 "f": "Merve Koç Pilates Studio",
@@ -3769,6 +3819,11 @@
 "f": "Nefes Pilates",
 "s": "Beşiktaş"
 },
+"negin-fit-studio-afyonkarahisar-merkez": {
+"c": "Afyonkarahisar",
+"f": "Negin Fit Studio",
+"s": "Afyonkarahisar Merkez"
+},
 "ness-pilates-pamukkale": {
 "c": "Denizli",
 "f": "Ness Pilates",
@@ -3798,6 +3853,11 @@
 "c": "İstanbul",
 "f": "New Pilates İstanbul",
 "s": "Üsküdar"
+},
+"nicefit-pilates-salonu-afyonkarahisar-merkez": {
+"c": "Afyonkarahisar",
+"f": "Nicefit Pilates Salonu",
+"s": "Afyonkarahisar Merkez"
 },
 "nicely-pilates-studio-buyukcekmece": {
 "c": "İstanbul",
@@ -4244,6 +4304,11 @@
 "f": "Pi Pilates Studio",
 "s": "Melikgazi"
 },
+"pi-zone-merkez": {
+"c": "Sivas",
+"f": "Pi-Zone",
+"s": "Merkez"
+},
 "pia-pilates-studyo-altindag": {
 "c": "Ankara",
 "f": "Pia Pilates Stüdyo",
@@ -4373,6 +4438,11 @@
 "c": "Kocaeli",
 "f": "Pilates Palas İzmit",
 "s": "İzmit"
+},
+"pilates-pilates-rabia-ozkinik-afyonkarahisar-merkez": {
+"c": "Afyonkarahisar",
+"f": "Pilates Pilates Rabia Özkınık",
+"s": "Afyonkarahisar Merkez"
 },
 "pilates-place-cankaya": {
 "c": "Ankara",
@@ -4658,6 +4728,11 @@
 "c": "Samsun",
 "f": "Queen Fitness&pilates",
 "s": "Atakum"
+},
+"rabia-benli-pilates-sivas-merkez": {
+"c": "Sivas",
+"f": "Rabia Benli Pilates",
+"s": "Sivas Merkez"
 },
 "rabia-reformer-pilates-studio-cukurova": {
 "c": "Adana",
@@ -5499,6 +5574,11 @@
 "f": "Suud Clinic Pilates",
 "s": "Alanya"
 },
+"swans-studio-merkez": {
+"c": "Sivas",
+"f": "Swans Studio",
+"s": "Merkez"
+},
 "sword-eye-studio-merkez": {
 "c": "Malatya",
 "f": "Sword Eye Studio",
@@ -5814,6 +5894,11 @@
 "f": "Vera Pilates Çarşamba",
 "s": "Çarşamba"
 },
+"vezia-pilates-sivas-merkez": {
+"c": "Sivas",
+"f": "Vezia Pilates Sivas",
+"s": "merkez"
+},
 "vi-fizyopilates-avcilar": {
 "c": "İstanbul",
 "f": "Vi Fizyopilates",
@@ -5959,6 +6044,11 @@
 "f": "Yogavia",
 "s": "Ereğli"
 },
+"yop-yelda-ozcan-pilates-elazig-merkez": {
+"c": "Elazığ",
+"f": "YOP | Yelda Özcan Pilates",
+"s": "Elazığ Merkez"
+},
 "york-pilates-talas": {
 "c": "Kayseri",
 "f": "York Pilates",
@@ -5988,6 +6078,11 @@
 "c": "İstanbul",
 "f": "Zehra Aksoy Pilates Studio",
 "s": "Gaziosmanpaşa"
+},
+"zellfit-pilates-reformer-elazig-merkez": {
+"c": "Elazığ",
+"f": "Zellfit Pilates Reformer",
+"s": "Elazığ Merkez"
 },
 "zen-pilates-studio-gebze": {
 "c": "Kocaeli",
