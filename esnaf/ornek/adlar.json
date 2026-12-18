@@ -549,6 +549,11 @@
 "f": "Bafra Çilek Spor",
 "s": "Bafra"
 },
+"bahar-celik-pilates-studio-batman-merkez": {
+"c": "Batman",
+"f": "Bahar Çelik Pilates Studio",
+"s": "Batman Merkez"
+},
 "bakirkoy-pilates-bakirkoy": {
 "c": "İstanbul",
 "f": "Bakırköy Pilates",
@@ -1129,6 +1134,11 @@
 "f": "CN Pilates Studio",
 "s": "Konyaaltı"
 },
+"cns-pilates-studio-adiyaman-adiyaman-merkez": {
+"c": "Adıyaman",
+"f": "Cns Pilates Studıo Adıyaman",
+"s": "Adıyaman Merkez"
+},
 "coolfit-pilates-reformer-kartepe": {
 "c": "Kocaeli",
 "f": "Coolfit Pilates Reformer",
@@ -1198,6 +1208,11 @@
 "c": "İzmir",
 "f": "Dd Pılates Studıo",
 "s": "Karabağlar"
+},
+"dd-saglikli-yasam-merkezi-batman-merkez": {
+"c": "Batman",
+"f": "DD Sağlıklı Yaşam Merkezi",
+"s": "Batman Merkez"
 },
 "deer-pilates-studio-besiktas": {
 "c": "İstanbul",
@@ -2119,6 +2134,11 @@
 "f": "Flow By Su Pilates Studio",
 "s": "Marmaris"
 },
+"flow-pilates-batman-merkez": {
+"c": "Batman",
+"f": "Flow Pilates",
+"s": "Batman Merkez"
+},
 "flow-z-pilates-cankaya": {
 "c": "Ankara",
 "f": "Flow’z Pilates",
@@ -2363,6 +2383,11 @@
 "c": "Ankara",
 "f": "Gölbaşı Lutes Kombi Servis",
 "s": "Gölbaşı"
+},
+"gold-spor-ve-yasam-merkezi-batman-merkez": {
+"c": "Batman",
+"f": "Gold Spor ve Yaşam Merkezi",
+"s": "Batman Merkez"
 },
 "golden-flow-pilates-academy-beylikduzu": {
 "c": "İstanbul",
@@ -2628,6 +2653,11 @@
 "c": "Ankara",
 "f": "HK Pilates Yenimahalle",
 "s": "Yenimahalle"
+},
+"holistic-saglikli-yasam-adiyaman-merkez": {
+"c": "Adıyaman",
+"f": "Holistic Sağlıklı Yaşam",
+"s": "Adıyaman Merkez"
 },
 "honey-pilates-studio-etimesgut": {
 "c": "Ankara",
@@ -3254,6 +3284,11 @@
 "f": "Lotus Pilates Stüdyo",
 "s": "Keçiören"
 },
+"lotus-yoga-pilates-studyosu-tokat-merkez": {
+"c": "Tokat",
+"f": "Lotus Yoga & Pilates Stüdyosu",
+"s": "Tokat Merkez"
+},
 "love-studio-yoga-pilates-tarsus": {
 "c": "Mersin",
 "f": "Love Studio Yoga&pilates",
@@ -3308,6 +3343,11 @@
 "c": "Balıkesir",
 "f": "M2 Pilates Studio",
 "s": "Altıeylül"
+},
+"macrofit-tokat-tokat-merkez": {
+"c": "Tokat",
+"f": "Macrofit Tokat",
+"s": "Tokat Merkez"
 },
 "madam-mermaid-pilates-studio-alanya": {
 "c": "Antalya",
@@ -4118,6 +4158,11 @@
 "c": "Aydın",
 "f": "Özay Fit Pilates | Reformer",
 "s": "Efeler"
+},
+"ozel-saglik-meslek-hizmet-tokat-merkez": {
+"c": "Tokat",
+"f": "Özel Sağlık Meslek Hizmet",
+"s": "Tokat Merkez"
 },
 "ozel-teknik-kombi-servisi-sultangazi": {
 "c": "İstanbul",
@@ -5444,6 +5489,11 @@
 "f": "Studio Aslıcan Özdim",
 "s": "Torbalı"
 },
+"studio-aysegul-fitness-adiyaman-merkez": {
+"c": "Adıyaman",
+"f": "Studio Ayşegül Fitness",
+"s": "Adıyaman Merkez"
+},
 "studio-by-elie-meram": {
 "c": "Konya",
 "f": "Studio By Elie",
@@ -5743,6 +5793,11 @@
 "c": "İzmir",
 "f": "Today Sports Pilates Stüdyosu",
 "s": "Gaziemir"
+},
+"tokat-gulse-pilates-tokat-merkez": {
+"c": "Tokat",
+"f": "Tokat Gülse Pilates",
+"s": "Tokat Merkez"
 },
 "too-fit-studio-pilates-odunpazari": {
 "c": "Eskişehir",
