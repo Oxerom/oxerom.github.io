@@ -384,6 +384,11 @@
 "f": "Asiya Pilates Studio",
 "s": "Yenimahalle"
 },
+"asli-sancar-pilates-studio-edirne-merkez": {
+"c": "Edirne",
+"f": "Aslı Sancar Pilates Studio",
+"s": "Edirne Merkez"
+},
 "aslife-health-club-sivas-merkez": {
 "c": "Sivas",
 "f": "Aslife Health Club Sivas",
@@ -1124,6 +1129,11 @@
 "f": "Çi Studio",
 "s": "Esenyurt"
 },
+"ciftlikkoy-aletli-pilates-ciftlikkoy": {
+"c": "Yalova",
+"f": "Çiftlikköy Aletli Pilates",
+"s": "Çiftlikköy"
+},
 "cigdem-ce-pilates-cayirova": {
 "c": "Kocaeli",
 "f": "Çiğdem'ce Pilates",
@@ -1344,6 +1354,11 @@
 "f": "Dilay Pilates Salonu",
 "s": "Eyüpsultan"
 },
+"dilay-pilates-studio-edirne-edirne-merkez": {
+"c": "Edirne",
+"f": "Dilay Pilates Studio Edirne",
+"s": "Edirne Merkez"
+},
 "dilek-cokurlu-pilates-basaksehir": {
 "c": "İstanbul",
 "f": "Dilek Çokurlu Pilates",
@@ -1419,6 +1434,11 @@
 "f": "Doğan Teknik Servis- Kombi",
 "s": "Buca"
 },
+"doruk-pilates-yalova-merkez": {
+"c": "Yalova",
+"f": "Doruk Pilates",
+"s": "Yalova Merkez"
+},
 "dr-pilates-studio-artuklu": {
 "c": "Mardin",
 "f": "Dr. Pilates Studıo",
@@ -1479,6 +1499,11 @@
 "f": "E306 Pilates Studio",
 "s": "Yenimahalle"
 },
+"ebru-aydin-pilates-studio-ciftlikkoy": {
+"c": "Yalova",
+"f": "Ebru Aydın Pilates Studio",
+"s": "Çiftlikköy"
+},
 "ebru-guner-pilates-studyo-cerkezkoy": {
 "c": "Tekirdağ",
 "f": "Ebru Güner Pilates Stüdyo",
@@ -1513,6 +1538,11 @@
 "c": "Ordu",
 "f": "Eda Pilates Fatsa",
 "s": "Fatsa"
+},
+"edirne-pilates-dilara-edirne-merkez": {
+"c": "Edirne",
+"f": "Edirne Pilates Dilara",
+"s": "Edirne Merkez"
 },
 "efeler-sihhi-tesisat-etimesgut": {
 "c": "Ankara",
@@ -1984,6 +2014,11 @@
 "f": "Fizyo Pilates",
 "s": "Karaköprü"
 },
+"fizyo77-saglikli-yasam-yalova-merkez": {
+"c": "Yalova",
+"f": "Fizyo77 Sağlıklı Yaşam",
+"s": "Yalova Merkez"
+},
 "fizyoaden-gunesli-pilates-bagcilar": {
 "c": "İstanbul",
 "f": "Fizyoaden Güneşli Pilates",
@@ -2098,6 +2133,11 @@
 "c": "Ankara",
 "f": "Fizyoterapist Hilal Şahin",
 "s": "Pursaklar"
+},
+"fizyoterapist-kubra-elif-corum-merkez": {
+"c": "Çorum",
+"f": "Fizyoterapist Kübra Elif",
+"s": "Çorum Merkez"
 },
 "fizyoterapist-nilufer-kaymak-selcuklu": {
 "c": "Konya",
@@ -3569,6 +3609,11 @@
 "f": "Mega Pilates Studio",
 "s": "Yenimahalle"
 },
+"mehtap-uysal-pilates-salonu-kesan": {
+"c": "Edirne",
+"f": "Mehtap Uysal Pilates Salonu",
+"s": "Keşan"
+},
 "meli-balance-studio-kepez": {
 "c": "Antalya",
 "f": "Meli Balance Studio",
@@ -3613,6 +3658,11 @@
 "c": "İstanbul",
 "f": "Meral Pilates Stüdyo",
 "s": "Gaziosmanpaşa"
+},
+"meral-studio-pilates-yoga-kesan": {
+"c": "Edirne",
+"f": "Meral Studio Pilates Yoga",
+"s": "Keşan"
 },
 "meram-vip-pilates-ems-studio-meram": {
 "c": "Konya",
@@ -3768,6 +3818,11 @@
 "c": "Ankara",
 "f": "Moonlightpilates",
 "s": "Çankaya"
+},
+"mor-pilates-studyo-yalova-yalova-merkez": {
+"c": "Yalova",
+"f": "Mor Pilates Stüdyo Yalova",
+"s": "Yalova Merkez"
 },
 "morepilatestuzla-tuzla": {
 "c": "İstanbul",
@@ -4404,6 +4459,11 @@
 "f": "Peri’s Pilates Studio",
 "s": "Yenişehir"
 },
+"perifit-studio-corum-corum-merkez": {
+"c": "Çorum",
+"f": "Perifit Studio Çorum",
+"s": "Çorum Merkez"
+},
 "perla-pilates-studyo-buca": {
 "c": "İzmir",
 "f": "Perla Pilates Stüdyo",
@@ -4729,6 +4789,11 @@
 "f": "Pilatess Queen",
 "s": "Darıca"
 },
+"pilatesystem-studyo-corum-corum-merkez": {
+"c": "Çorum",
+"f": "Pilatesystem Stüdyo Çorum",
+"s": "Çorum Merkez"
+},
 "pilatisyen-studio-tarsus": {
 "c": "Mersin",
 "f": "Pilatisyen Studio",
@@ -4763,6 +4828,11 @@
 "c": "İzmir",
 "f": "Plus Pilates Studio",
 "s": "Karabağlar"
+},
+"point-pilates-yalova-merkez": {
+"c": "Yalova",
+"f": "Point Pilates",
+"s": "Yalova Merkez"
 },
 "poisem-pilates-palandoken": {
 "c": "Erzurum",
@@ -5124,6 +5194,11 @@
 "f": "Seal Pilates Studio",
 "s": "Balçova"
 },
+"seda-balkan-studio-edirne-merkez": {
+"c": "Edirne",
+"f": "Seda Balkan Studio",
+"s": "Edirne Merkez"
+},
 "sefa-kombi-darica": {
 "c": "Kocaeli",
 "f": "Sefa Kombi",
@@ -5268,6 +5343,11 @@
 "c": "Balıkesir",
 "f": "Sevilayavcipilatesstudio",
 "s": "Edremit"
+},
+"sevim-coskun-face-body-art-yalova-merkez": {
+"c": "Yalova",
+"f": "Sevim Coşkun Face&body Art",
+"s": "Yalova Merkez"
 },
 "sevinc-le-pilates-studyosu-yenisehir": {
 "c": "Mersin",
@@ -5488,6 +5568,11 @@
 "c": "Ankara",
 "f": "Soyer Soğutma",
 "s": "Mamak"
+},
+"sp-pilates-studio-yalova-merkez": {
+"c": "Yalova",
+"f": "Sp Pilates Studio",
+"s": "Yalova Merkez"
 },
 "sporium-kardiyo-reformer-torbali": {
 "c": "İzmir",
@@ -5814,6 +5899,11 @@
 "f": "The Pilates Lab Studio",
 "s": "Konyaaltı"
 },
+"the-pilates-reformer-studio-corum-merkez": {
+"c": "Çorum",
+"f": "The Pilates Reformer Studio",
+"s": "Çorum Merkez"
+},
 "the-pilates-studio-777-ni-lufer": {
 "c": "Bursa",
 "f": "The Pilates Studio 777",
@@ -6118,6 +6208,11 @@
 "c": "İstanbul",
 "f": "White Pilates Yoga Studio",
 "s": "Sancaktepe"
+},
+"wind-pilates-studio-corum-merkez": {
+"c": "Çorum",
+"f": "Wind Pilates Studio",
+"s": "Çorum Merkez"
 },
 "wo-club-odunpazari": {
 "c": "Eskişehir",
