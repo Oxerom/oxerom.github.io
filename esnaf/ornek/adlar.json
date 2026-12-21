@@ -109,6 +109,11 @@
 "f": "Akça Ltd. Şti. Teknik Servis",
 "s": "Çankaya"
 },
+"akcakoca-fizyoterapist-faruk-akcakoca": {
+"c": "Düzce",
+"f": "Akçakoca Fizyoterapist Faruk",
+"s": "Akçakoca"
+},
 "akdeniz-reformer-hacet-alanya": {
 "c": "Antalya",
 "f": "Akdeniz Reformer Hacet",
@@ -1309,6 +1314,11 @@
 "f": "Derya Gürel Pılates Stüdyosu",
 "s": "Mezitli"
 },
+"derya-pilates-osmaniye-merkez": {
+"c": "Osmaniye",
+"f": "Derya Pilates",
+"s": "Osmaniye Merkez"
+},
 "destina-pilates-umraniye": {
 "c": "İstanbul",
 "f": "Destina Pilates",
@@ -1598,6 +1608,11 @@
 "c": "İstanbul",
 "f": "Elif İnci Pilates Studio",
 "s": "Bayrampaşa"
+},
+"elize-pilates-studyo-merkez": {
+"c": "Düzce",
+"f": "Elize Pilates Stüdyo",
+"s": "Merkez"
 },
 "ellavie-pilates-studio-zeytinburnu": {
 "c": "İstanbul",
@@ -2468,6 +2483,11 @@
 "c": "Ankara",
 "f": "Gölbaşı Lutes Kombi Servis",
 "s": "Gölbaşı"
+},
+"gold-gym-osmaniye-osmaniye-merkez": {
+"c": "Osmaniye",
+"f": "Gold Gym Osmaniye",
+"s": "Osmaniye Merkez"
 },
 "gold-spor-ve-yasam-merkezi-batman-merkez": {
 "c": "Batman",
@@ -3874,6 +3894,11 @@
 "f": "Mpilates Studio Reformer Van",
 "s": "İpekyolu"
 },
+"mrs-didem-pilates-studio-merkez": {
+"c": "Düzce",
+"f": "Mrs. Didem Pilates Studio",
+"s": "Merkez"
+},
 "mrv-teknik-kombi-klima-servisi-pendik": {
 "c": "İstanbul",
 "f": "Mrv Teknık Kombı Klıma Servısı",
@@ -4509,6 +4534,11 @@
 "f": "Pilates Academy",
 "s": "Manavgat"
 },
+"pilates-bb-fit-studyo-kirklareli-merkez": {
+"c": "Kırklareli",
+"f": "Pilates BB Fit Stüdyo",
+"s": "Kırklareli Merkez"
+},
 "pilates-by-demet-studio-saricam": {
 "c": "Adana",
 "f": "Pilates By Demet Studio",
@@ -4518,6 +4548,11 @@
 "c": "Antalya",
 "f": "Pilates By Ebru",
 "s": "Muratpaşa"
+},
+"pilates-by-merve-dondu-osmaniye-merkez": {
+"c": "Osmaniye",
+"f": "Pilates By Merve Döndü",
+"s": "Osmaniye Merkez"
 },
 "pilates-by-pervin-reformer-baglar": {
 "c": "Diyarbakır",
@@ -4678,6 +4713,11 @@
 "c": "İstanbul",
 "f": "Pilates Studio Pınar",
 "s": "Beylikdüzü"
+},
+"pilates-studyo-e-k-kirklareli-merkez": {
+"c": "Kırklareli",
+"f": "Pilates Stüdyo E.K",
+"s": "Kırklareli Merkez"
 },
 "pilates-time-academy-etimesgut": {
 "c": "Ankara",
@@ -5178,6 +5218,11 @@
 "c": "Konya",
 "f": "SC Pilates Studio",
 "s": "Selçuklu"
+},
+"sd-reformer-pilates-osmaniye-merkez": {
+"c": "Osmaniye",
+"f": "SD Reformer Pilates",
+"s": "Osmaniye Merkez"
 },
 "sea-pilates-studio-cekmekoy-cekmekoy": {
 "c": "İstanbul",
