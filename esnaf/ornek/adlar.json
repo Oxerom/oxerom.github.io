@@ -879,6 +879,11 @@
 "f": "Bonnie Pilates",
 "s": "Kadıköy"
 },
+"bonte-pilates-studio-kutahya-merkez": {
+"c": "Kütahya",
+"f": "Bonte Pilates Studio",
+"s": "Kütahya Merkez"
+},
 "bordo-pilates-academy-cankaya": {
 "c": "Ankara",
 "f": "Bordo Pilates Academy",
@@ -978,6 +983,11 @@
 "c": "İstanbul",
 "f": "Büşra Doğan Pilates Stüdyo",
 "s": "Kağıthane"
+},
+"busra-egce-pilates-studio-kutahya-merkez": {
+"c": "Kütahya",
+"f": "Büşra Eğce Pilates Studio",
+"s": "Kütahya Merkez"
 },
 "buti-pilates-gaziemir-gaziemir": {
 "c": "İzmir",
@@ -1694,6 +1704,11 @@
 "f": "Erhan Usta Su Tesisat",
 "s": "Maltepe"
 },
+"erica-wellness-merkez": {
+"c": "Isparta",
+"f": "Erica Wellness",
+"s": "Merkez"
+},
 "erikli-desfit-pilates-studio-yildirim": {
 "c": "Bursa",
 "f": "Erikli Desfit Pilates Studio",
@@ -1814,6 +1829,11 @@
 "f": "Feb Studıo",
 "s": "Osmangazi̇"
 },
+"femme-pilates-studyo-kutahya-merkez": {
+"c": "Kütahya",
+"f": "Femme Pilates Stüdyo",
+"s": "Kütahya Merkez"
+},
 "ferhat-altundag-fizyoterapi-haliliye": {
 "c": "Şanlıurfa",
 "f": "Ferhat Altundağ Fizyoterapi",
@@ -1883,6 +1903,11 @@
 "c": "Ankara",
 "f": "First Step Pilates Studio",
 "s": "Keçiören"
+},
+"firuze-alperturk-fit-yasam-kutahya-merkez": {
+"c": "Kütahya",
+"f": "Firuze Alpertürk Fit Yaşam",
+"s": "Kütahya Merkez"
 },
 "fit-4-plus-sehitkamil": {
 "c": "Gaziantep",
@@ -2049,6 +2074,11 @@
 "f": "Fizyocore",
 "s": "Ortahisar"
 },
+"fizyodm-isparta-merkez": {
+"c": "Isparta",
+"f": "Fizyodm",
+"s": "Isparta Merkez"
+},
 "fizyoflex-pilates-studio-yenimahalle": {
 "c": "Ankara",
 "f": "Fizyoflex Pilates Studio",
@@ -2058,6 +2088,11 @@
 "c": "Gaziantep",
 "f": "Fizyoflex Sağlıklı Yaşam",
 "s": "Şahinbey"
+},
+"fizyofly-burdur-merkez": {
+"c": "Isparta",
+"f": "Fizyofly",
+"s": "Burdur Merkez"
 },
 "fizyohel-studio-alanya-alanya": {
 "c": "Antalya",
@@ -2293,6 +2328,11 @@
 "c": "İstanbul",
 "f": "Fours Pilates Studio Bakırköy",
 "s": "Bakırköy"
+},
+"free-selection-pilates-studio-merkez": {
+"c": "Uşak",
+"f": "Free Selection Pilates Studio",
+"s": "merkez"
 },
 "freeflight-pilates-arifiye": {
 "c": "Sakarya",
@@ -2894,6 +2934,11 @@
 "f": "Isıyel Teknik-Kombi",
 "s": "Pursaklar"
 },
+"isparta-pilates-merwellness-merkez": {
+"c": "Isparta",
+"f": "Isparta Pilates Merwellness",
+"s": "Merkez"
+},
 "istiklal-kombi-teknik-servisi-umraniye": {
 "c": "İstanbul",
 "f": "İstiklal Kombi Teknik Servisi",
@@ -3418,6 +3463,11 @@
 "c": "İzmir",
 "f": "Lumia Pilates Stüdyo",
 "s": "Bornova"
+},
+"lumina-pilates-esme": {
+"c": "Uşak",
+"f": "Lumina Pilates",
+"s": "Eşme"
 },
 "lumos-pilates-studio-izmit": {
 "c": "Kocaeli",
@@ -3999,6 +4049,11 @@
 "f": "Nb Stüdyo Pilates",
 "s": "Çekmeköy"
 },
+"nbstudyopilatess-merkez": {
+"c": "Uşak",
+"f": "Nbstüdyopilatess",
+"s": "Merkez"
+},
 "nefes-pilates-besiktas": {
 "c": "İstanbul",
 "f": "Nefes Pilates",
@@ -4328,6 +4383,11 @@
 "c": "Gaziantep",
 "f": "Özge Aslan Yoga Pilates",
 "s": "Şehitkamil"
+},
+"ozge-pilates-studio-isparta-merkez": {
+"c": "Isparta",
+"f": "Özge Pilates Studio",
+"s": "Isparta Merkez"
 },
 "ozge-style-kadin-spor-studyosu-cankaya": {
 "c": "Ankara",
@@ -4839,6 +4899,11 @@
 "f": "Pilatesystem Stüdyo Çorum",
 "s": "Çorum Merkez"
 },
+"pilateva-s-pilates-studio-kutahya-merkez": {
+"c": "Kütahya",
+"f": "Pilateva's Pilates Studio",
+"s": "Kütahya Merkez"
+},
 "pilatisyen-studio-tarsus": {
 "c": "Mersin",
 "f": "Pilatisyen Studio",
@@ -5008,6 +5073,11 @@
 "c": "İstanbul",
 "f": "Re-Form Pilates",
 "s": "Eyüpsultan"
+},
+"re-form-pt-studio-merkez": {
+"c": "Uşak",
+"f": "Re-Form Pt Studio",
+"s": "Merkez"
 },
 "ref-studio-altieylul": {
 "c": "Balıkesir",
@@ -5453,6 +5523,11 @@
 "c": "Ankara",
 "f": "Si Belle Pilates Stüdyosu",
 "s": "Mamak"
+},
+"sibel-askin-boran-pilates-simav": {
+"c": "Kütahya",
+"f": "Sibel Aşkın Boran Pilates",
+"s": "Simav"
 },
 "sigma-pilates-studio-bahcelievler": {
 "c": "İstanbul",
@@ -6363,6 +6438,11 @@
 "c": "Mersin",
 "f": "Yoyo Pilates Studio",
 "s": "Yenişehir"
+},
+"z-pilates-isparta-merkez": {
+"c": "Isparta",
+"f": "Z Pilates",
+"s": "Isparta Merkez"
 },
 "zafer-sihhi-tesisat-cankaya": {
 "c": "Ankara",
