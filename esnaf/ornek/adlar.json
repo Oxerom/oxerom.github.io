@@ -864,6 +864,11 @@
 "f": "Bodyvita Pilates Studio",
 "s": "Güzelbahçe"
 },
+"bolu-feedback-fitness-salonu-bolu-merkez": {
+"c": "Bolu",
+"f": "Bolu Feedback Fitness Salonu",
+"s": "Bolu Merkez"
+},
 "bolvadin-terapilates-fizik-bolvadin": {
 "c": "Afyonkarahisar",
 "f": "Bolvadin Terapilates Fizik",
@@ -1379,6 +1384,11 @@
 "f": "Dilay Pilates Studio Edirne",
 "s": "Edirne Merkez"
 },
+"dilek-batman-pilates-studio-bolu-merkez": {
+"c": "Bolu",
+"f": "Dilek Batman Pilates Studio",
+"s": "Bolu Merkez"
+},
 "dilek-cokurlu-pilates-basaksehir": {
 "c": "İstanbul",
 "f": "Dilek Çokurlu Pilates",
@@ -1438,6 +1448,11 @@
 "c": "İstanbul",
 "f": "Doğa Kombi Servisi",
 "s": "Kartal"
+},
+"doga-pilates-studio-bolu-merkez": {
+"c": "Bolu",
+"f": "Doğa Pilates Studio",
+"s": "Bolu Merkez"
 },
 "doga-pilates-studyo-melikgazi": {
 "c": "Kayseri",
@@ -2029,6 +2044,11 @@
 "f": "Fitzen Reformer Pilates",
 "s": "Konyaaltı"
 },
+"fiveflex-egzersiz-atolyesi-aksaray-merkez": {
+"c": "Aksaray",
+"f": "Fiveflex Egzersiz Atölyesi",
+"s": "Aksaray Merkez"
+},
 "fiziofitstudyo-bagcilar": {
 "c": "İstanbul",
 "f": "Fiziofitstüdyo",
@@ -2193,6 +2213,11 @@
 "c": "Konya",
 "f": "Fizyoterapist Nilüfer Kaymak",
 "s": "Selçuklu"
+},
+"fizyoterapist-seda-kakiz-ozel-kirikkale-merkez": {
+"c": "Kırıkkale",
+"f": "Fizyoterapist Seda Kakız Özel",
+"s": "Kırıkkale Merkez"
 },
 "fizyoterapist-serhat-akyuz-sahinbey": {
 "c": "Gaziantep",
@@ -2769,6 +2794,11 @@
 "f": "Hero Pilates Studio Fzt.",
 "s": "Osmangazi̇"
 },
+"herols-training-studio-yahsihan": {
+"c": "Kırıkkale",
+"f": "Herols Training Studio",
+"s": "Yahşihan"
+},
 "hilal-mercan-pilates-gaziosmanpasa": {
 "c": "İstanbul",
 "f": "Hilal Mercan Pilates",
@@ -3268,6 +3298,11 @@
 "c": "Balıkesir",
 "f": "Ladies10 Pilates Studio",
 "s": "Edremit"
+},
+"lady-fit-aksaray-fitness-aksaray-merkez": {
+"c": "Aksaray",
+"f": "Lady Fit Aksaray | Fitness |",
+"s": "Aksaray Merkez"
 },
 "lady-fit-pilates-manavgat": {
 "c": "Antalya",
@@ -4359,6 +4394,11 @@
 "f": "Orenda Pilates",
 "s": "Milas"
 },
+"ortakoy-pilates-studio-besiktas": {
+"c": "Aksaray",
+"f": "Ortaköy Pilates Studio",
+"s": "Beşiktaş"
+},
 "oz-er-teknik-beyaz-esya-kombi-golbasi": {
 "c": "Ankara",
 "f": "Öz-Er Teknik Beyaz Eşya Kombi",
@@ -4759,6 +4799,11 @@
 "f": "Pilates Studio 222",
 "s": "Menderes"
 },
+"pilates-studio-by-didem-ozalp-bolu-merkez": {
+"c": "Bolu",
+"f": "Pilates Studio By Didem Özalp",
+"s": "Bolu Merkez"
+},
 "pilates-studio-by-dilek-ates-mudanya": {
 "c": "Bursa",
 "f": "Pilates Studio By Dilek Ateş",
@@ -4938,6 +4983,11 @@
 "c": "İzmir",
 "f": "Plus Pilates Studio",
 "s": "Karabağlar"
+},
+"pnr-fit-studio-kirikkale-merkez": {
+"c": "Kırıkkale",
+"f": "Pnr Fit Studio",
+"s": "Kırıkkale Merkez"
 },
 "point-pilates-yalova-merkez": {
 "c": "Yalova",
@@ -5769,6 +5819,11 @@
 "f": "Studio 29 Egzersiz Danışmanlık",
 "s": "Bağcılar"
 },
+"studio-8-fitness-pilates-bolu-merkez": {
+"c": "Bolu",
+"f": "Studio 8 Fitness&pilates",
+"s": "Bolu Merkez"
+},
 "studio-aruna-didim": {
 "c": "Aydın",
 "f": "Studio Aruna",
@@ -6343,6 +6398,11 @@
 "c": "Eskişehir",
 "f": "Wo Club",
 "s": "Odunpazarı"
+},
+"xtreme-pilates-yahsihan": {
+"c": "Kırıkkale",
+"f": "Xtreme Pilates",
+"s": "Yahşihan"
 },
 "y-body-pilates-studio-cerkezkoy": {
 "c": "Tekirdağ",
