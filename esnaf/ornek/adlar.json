@@ -599,6 +599,11 @@
 "f": "Balance Fit Wellness Studio",
 "s": "Balçova"
 },
+"balancepoint-nigde-merkez": {
+"c": "Niğde",
+"f": "Balancepoint",
+"s": "Niğde Merkez"
+},
 "bang-fitness-edremit": {
 "c": "Balıkesir",
 "f": "Bang Fitness",
@@ -608,6 +613,11 @@
 "c": "İstanbul",
 "f": "Barba Pilates&wellness Studio",
 "s": "Batı Ataşehir"
+},
+"basak-duran-pilates-studio-karaman-merkez": {
+"c": "Karaman",
+"f": "Başak Duran Pilates Studio",
+"s": "Karaman Merkez"
 },
 "basaksehir-pilates-klinigi-basaksehir": {
 "c": "İstanbul",
@@ -778,6 +788,11 @@
 "c": "İstanbul",
 "f": "Bilgi Teknik | Kombi",
 "s": "Ataşehir"
+},
+"bk-pilates-studio-bor": {
+"c": "Niğde",
+"f": "BK Pilates Studio",
+"s": "Bor"
 },
 "black-fit-pilates-studio-muratpasa": {
 "c": "Antalya",
@@ -974,6 +989,11 @@
 "f": "Bursa Pilates",
 "s": "Ni̇lüfer"
 },
+"buse-akdogan-pilates-studio-kastamonu-merkez": {
+"c": "Kastamonu",
+"f": "Buse Akdoğan Pilates Studio",
+"s": "Kastamonu Merkez"
+},
 "buse-kara-pilates-studyo-denizli-merkezefendi": {
 "c": "Denizli",
 "f": "Buse Kara Pilates Stüdyo",
@@ -999,10 +1019,20 @@
 "f": "Buti Pilates Gaziemir",
 "s": "Gaziemir"
 },
+"by-ruken-sevgi-pilates-studyo-kastamonu-merkez": {
+"c": "Kastamonu",
+"f": "By Ruken Sevgi Pilates Studyo",
+"s": "Kastamonu Merkez"
+},
 "c-a-clinic-ankara-pilates-cankaya": {
 "c": "Ankara",
 "f": "C.a Clinic Ankara Pilates",
 "s": "Çankaya"
+},
+"c-fit-welness-studio-ardesen": {
+"c": "Rize",
+"f": "C'fit Welness Studio",
+"s": "Ardeşen"
 },
 "cadde-35-pilates-training-karsiyaka": {
 "c": "İzmir",
@@ -1224,6 +1254,11 @@
 "f": "Cove Coffee&pilates",
 "s": "Kağıthane"
 },
+"crp-spor-merkezi-nigde-merkez": {
+"c": "Niğde",
+"f": "Crp Spor Merkezi",
+"s": "Niğde Merkez"
+},
 "d-f-era-pilates-studyo-altieylul": {
 "c": "Balıkesir",
 "f": "D&f Era Pilates Stüdyo",
@@ -1434,6 +1469,11 @@
 "f": "Diyarbakir Pilates Hilal",
 "s": "Kayapınar"
 },
+"diyetterapi-saglikli-yasam-safranbolu": {
+"c": "Karabük",
+"f": "Diyetterapi Sağlıklı Yaşam",
+"s": "Safranbolu"
+},
 "dk-pilates-studio-cankaya": {
 "c": "Ankara",
 "f": "Dk Pilates Studio",
@@ -1554,6 +1594,11 @@
 "f": "EC Pilates Studio Balçova",
 "s": "Balçova"
 },
+"ece-karan-pilates-studio-rize-merkez": {
+"c": "Rize",
+"f": "Ece Karan Pilates Studio",
+"s": "Rize Merkez"
+},
 "ecem-arli-studio-well-mentese": {
 "c": "Muğla",
 "f": "Ecem Arlı Studıo Well",
@@ -1634,6 +1679,11 @@
 "f": "Elif İnci Pilates Studio",
 "s": "Bayrampaşa"
 },
+"elit-studyo-pilates-kastamonu-merkez": {
+"c": "Kastamonu",
+"f": "Elit Stüdyo Pilates",
+"s": "Kastamonu Merkez"
+},
 "elize-pilates-studyo-merkez": {
 "c": "Düzce",
 "f": "Elize Pilates Stüdyo",
@@ -1673,6 +1723,11 @@
 "c": "İzmir",
 "f": "Energymoodon By Ezgi",
 "s": "Bayraklı"
+},
+"enpilates-rize-merkez": {
+"c": "Rize",
+"f": "Enpilates",
+"s": "Rize Merkez"
 },
 "eny-klinik-pilates-egzersiz-gungoren": {
 "c": "İstanbul",
@@ -1758,6 +1813,11 @@
 "c": "Eskişehir",
 "f": "Eskişehir Aura Pilates",
 "s": "Tepebaşı"
+},
+"espina-pilates-studio-bor": {
+"c": "Niğde",
+"f": "Espina Pilates Studio",
+"s": "Bor"
 },
 "esra-kara-fit-form-pilates-edremit": {
 "c": "Balıkesir",
@@ -1903,6 +1963,11 @@
 "c": "Balıkesir",
 "f": "Fil Pilates Studio",
 "s": "Karesi"
+},
+"find-me-pilates-studio-kastamonu-merkez": {
+"c": "Kastamonu",
+"f": "Find Me Pilates Studio",
+"s": "Kastamonu Merkez"
 },
 "fiore-yoga-pilates-bandirma": {
 "c": "Balıkesir",
@@ -2054,6 +2119,11 @@
 "f": "Fiziofitstüdyo",
 "s": "Bağcılar"
 },
+"fizyo-denge-fizyoterapi-kastamonu-merkez": {
+"c": "Kastamonu",
+"f": "Fizyo Denge Fizyoterapi",
+"s": "Kastamonu Merkez"
+},
 "fizyo-flexart-cankaya": {
 "c": "Ankara",
 "f": "Fizyo Flexart",
@@ -2093,6 +2163,11 @@
 "c": "Trabzon",
 "f": "Fizyocore",
 "s": "Ortahisar"
+},
+"fizyodiyet-cayeli": {
+"c": "Rize",
+"f": "Fizyodiyet",
+"s": "Çayeli"
 },
 "fizyodm-isparta-merkez": {
 "c": "Isparta",
@@ -2194,6 +2269,11 @@
 "f": "Fizyoterapist Duru Doğruer",
 "s": "Afyonkarahisar Merkez"
 },
+"fizyoterapist-furkan-nevsehir-merkez": {
+"c": "Nevşehir",
+"f": "Fizyoterapist Furkan",
+"s": "Nevşehir Merkez"
+},
 "fizyoterapist-gizem-uyar-cankaya": {
 "c": "Ankara",
 "f": "Fizyoterapist Gizem Uyar |",
@@ -2223,6 +2303,16 @@
 "c": "Gaziantep",
 "f": "Fizyoterapist Serhat Akyüz |",
 "s": "Şahinbey"
+},
+"fizyoterapist-seyma-saliha-nigde-merkez": {
+"c": "Niğde",
+"f": "Fizyoterapist Şeyma Saliha",
+"s": "Niğde Merkez"
+},
+"fizyoterapist-ugur-sahin-nigde-merkez": {
+"c": "Niğde",
+"f": "Fizyoterapist Uğur Şahin",
+"s": "Niğde Merkez"
 },
 "fizyoterapist-yeter-kurc-arsuz": {
 "c": "Hatay",
@@ -2343,6 +2433,11 @@
 "c": "Ankara",
 "f": "Formlife Sports Center",
 "s": "Yenimahalle"
+},
+"fortius-pilates-studio-kastamonu-merkez": {
+"c": "Kastamonu",
+"f": "Fortius Pilates Studio",
+"s": "Kastamonu Merkez"
 },
 "fours-pilates-private-studio-bakirkoy": {
 "c": "İstanbul",
@@ -2568,6 +2663,11 @@
 "c": "İstanbul",
 "f": "Gonca Deniz Pilates Stüdyo",
 "s": "Pendik"
+},
+"goncagul-dagdeviren-pilates-nevsehir-merkez": {
+"c": "Nevşehir",
+"f": "Goncagül Dağdeviren Pilates",
+"s": "Nevşehir Merkez"
 },
 "goodness-pilates-studio-buca": {
 "c": "İzmir",
@@ -2819,6 +2919,11 @@
 "f": "His Pilates",
 "s": "Beşiktaş"
 },
+"hiss-studio-merzifon-merzifon": {
+"c": "Amasya",
+"f": "Hiss Studio Merzifon",
+"s": "Merzifon"
+},
 "hit-pilates-studio-by-kubra-menemen": {
 "c": "İzmir",
 "f": "Hit Pilates Studio By Kübra",
@@ -2908,6 +3013,11 @@
 "c": "İzmir",
 "f": "İlknur Uğur",
 "s": "Çiğli"
+},
+"inayet-cosgun-pilates-akademi-nevsehir-merkez": {
+"c": "Nevşehir",
+"f": "İnayet Coşgun Pilates Akademi",
+"s": "Nevşehir Merkez"
 },
 "inci-pilates-studio-bandirma": {
 "c": "Balıkesir",
@@ -3429,6 +3539,11 @@
 "f": "Lita Pilates Studio",
 "s": "İzmit"
 },
+"litfit-clup-pilates-ems-studio-nigde-merkez": {
+"c": "Niğde",
+"f": "Litfit Clup Pilates-Ems Studıo",
+"s": "Niğde Merkez"
+},
 "liya-pilates-sultangazi": {
 "c": "İstanbul",
 "f": "Liya Pilates",
@@ -3728,6 +3843,11 @@
 "c": "Kocaeli",
 "f": "Melike Ermiş Pilates Studio",
 "s": "Gebze"
+},
+"melis-sehirlioglu-studio-nar": {
+"c": "Nevşehir",
+"f": "Melis Şehirlioğlu Studıo",
+"s": "Nar"
 },
 "melisa-artic-pilates-studio-sultangazi": {
 "c": "İstanbul",
@@ -4063,6 +4183,11 @@
 "c": "Kocaeli",
 "f": "Narma Flow Pilates Studio",
 "s": "Gebze"
+},
+"natilus-spor-merkezi-giresun-merkez": {
+"c": "Giresun",
+"f": "Natilus Spor Merkezi",
+"s": "Giresun Merkez"
 },
 "natura-pilates-studio-cankaya": {
 "c": "Ankara",
@@ -4498,6 +4623,11 @@
 "c": "Sakarya",
 "f": "Passez Pilates Studio",
 "s": "Adapazarı"
+},
+"passionis-pilates-studio-kastamonu-merkez": {
+"c": "Kastamonu",
+"f": "Passionis Pilates Studio",
+"s": "Kastamonu Merkez"
 },
 "pastel-pilates-butik-studio-kadikoy": {
 "c": "İstanbul",
@@ -4939,6 +5069,11 @@
 "f": "Pilatess Queen",
 "s": "Darıca"
 },
+"pilatesystem-kastamonu-kastamonu-merkez": {
+"c": "Kastamonu",
+"f": "Pilatesystem Kastamonu",
+"s": "Kastamonu Merkez"
+},
 "pilatesystem-studyo-corum-corum-merkez": {
 "c": "Çorum",
 "f": "Pilatesystem Stüdyo Çorum",
@@ -5084,6 +5219,11 @@
 "f": "Pureform Studıo",
 "s": "Manavgat"
 },
+"pusula-yoga-pilates-karaman-merkez": {
+"c": "Karaman",
+"f": "Pusula Yoga & Pilates",
+"s": "Karaman Merkez"
+},
 "queen-fitness-pilates-atakum": {
 "c": "Samsun",
 "f": "Queen Fitness&pilates",
@@ -5108,6 +5248,11 @@
 "c": "Ankara",
 "f": "Radiant Pilates Studio",
 "s": "Etimesgut"
+},
+"raya-pilates-studio-safranbolu": {
+"c": "Karabük",
+"f": "Raya Pilates Studio",
+"s": "Safranbolu"
 },
 "rd-reformer-pilates-studio-seyhan": {
 "c": "Adana",
@@ -5258,6 +5403,11 @@
 "c": "Ankara",
 "f": "Şafak Teknik Kombi Klima Kazan",
 "s": "Çankaya"
+},
+"safranbolu-fit-bir-biz-gym-safranbolu": {
+"c": "Karabük",
+"f": "Safranbolu Fit Bir Biz Gym",
+"s": "Safranbolu"
 },
 "sahin-isiteknik-kombi-bakim-pendik": {
 "c": "İstanbul",
@@ -5509,6 +5659,11 @@
 "f": "Sevgi Can Pilates Studyo",
 "s": "Üsküdar"
 },
+"sevgi-pilates-studio-amasya-merkez": {
+"c": "Amasya",
+"f": "Sevgi Pilates Studio",
+"s": "Amasya Merkez"
+},
 "sevilayavcipilatesstudio-edremit": {
 "c": "Balıkesir",
 "f": "Sevilayavcipilatesstudio",
@@ -5623,6 +5778,11 @@
 "c": "Ankara",
 "f": "Sincan Ata Teknik Kombi",
 "s": "Sincan"
+},
+"sinem-karadagli-pilates-studio-merkez": {
+"c": "Karabük",
+"f": "Sinem Karadağlı Pilates Studio",
+"s": "Merkez"
 },
 "sinerji-adalet-saglikli-yasam-denizli-merkezefendi": {
 "c": "Denizli",
@@ -6129,6 +6289,11 @@
 "f": "Theathletics Personal",
 "s": "Çankaya"
 },
+"tiger-studio-pilates-kastamonu-merkez": {
+"c": "Kastamonu",
+"f": "Tıger Studıo Pılates",
+"s": "Kastamonu Merkez"
+},
 "tint-pilates-studio-etimesgut": {
 "c": "Ankara",
 "f": "Tint Pilates Studio",
@@ -6263,6 +6428,11 @@
 "c": "Samsun",
 "f": "Uzm.fzt. Eda Kocabaş | Fzt.",
 "s": "Çarşamba"
+},
+"uzman-fit-pilates-amasya-merkez": {
+"c": "Amasya",
+"f": "Uzman Fit Pilates",
+"s": "Amasya Merkez"
 },
 "uzman-kombi-klima-cekmekoy": {
 "c": "İstanbul",
@@ -6498,6 +6668,11 @@
 "c": "Mersin",
 "f": "Yoyo Pilates Studio",
 "s": "Yenişehir"
+},
+"yuna-pilates-studio-nevsehir-merkez": {
+"c": "Nevşehir",
+"f": "Yuna Pilates Studio",
+"s": "Nevşehir Merkez"
 },
 "z-pilates-isparta-merkez": {
 "c": "Isparta",
