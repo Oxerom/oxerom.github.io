@@ -2269,6 +2269,11 @@
 "f": "Fizyoterapist Duru Doğruer",
 "s": "Afyonkarahisar Merkez"
 },
+"fizyoterapist-furkan-ergul-kirsehir-merkez": {
+"c": "Kırşehir",
+"f": "Fizyoterapist Furkan Ergül",
+"s": "Kırşehir Merkez"
+},
 "fizyoterapist-furkan-nevsehir-merkez": {
 "c": "Nevşehir",
 "f": "Fizyoterapist Furkan",
@@ -5219,6 +5224,11 @@
 "f": "Pureform Studıo",
 "s": "Manavgat"
 },
+"purple-pilates-studio-kirsehir-merkez": {
+"c": "Kırşehir",
+"f": "Purple Pilates Studio",
+"s": "Kırşehir Merkez"
+},
 "pusula-yoga-pilates-karaman-merkez": {
 "c": "Karaman",
 "f": "Pusula Yoga & Pilates",
@@ -5624,6 +5634,11 @@
 "f": "Serap Yılmaz Pılates Studıo",
 "s": "Yıldırım"
 },
+"serpilates-studio-yozgat-merkez": {
+"c": "Yozgat",
+"f": "Serpilates Studio",
+"s": "Yozgat Merkez"
+},
 "serra-ozgen-studio-cigli": {
 "c": "İzmir",
 "f": "Serra Özgen Studio",
@@ -5653,6 +5668,11 @@
 "c": "Aydın",
 "f": "Sevgi Abra Reformer Pilates",
 "s": "Efeler"
+},
+"sevgi-bal-pilates-studio-yozgat-merkez": {
+"c": "Yozgat",
+"f": "Sevgi Bal Pilates Studio",
+"s": "Yozgat Merkez"
 },
 "sevgi-can-pilates-studyo-uskudar": {
 "c": "İstanbul",
