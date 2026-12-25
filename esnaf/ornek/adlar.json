@@ -389,6 +389,11 @@
 "f": "Asiya Pilates Studio",
 "s": "Yenimahalle"
 },
+"asli-erdem-spor-merkezi-siirt-merkez": {
+"c": "Siirt",
+"f": "Aslı Erdem Spor Merkezi",
+"s": "Siirt Merkez"
+},
 "asli-sancar-pilates-studio-edirne-merkez": {
 "c": "Edirne",
 "f": "Aslı Sancar Pilates Studio",
@@ -954,6 +959,11 @@
 "f": "BT Fithouse Performans Pilates",
 "s": "Yeşilyurt"
 },
+"btr-pilates-studio-erzincan-erzincan-merkez": {
+"c": "Erzincan",
+"f": "BTR Pilates Studio Erzincan",
+"s": "Erzincan Merkez"
+},
 "buca-kombi-dogalgaz-klima-buca": {
 "c": "İzmir",
 "f": "Buca Kombi Doğalgaz Klima",
@@ -1038,6 +1048,11 @@
 "c": "İzmir",
 "f": "Cadde 35 Pilates Training",
 "s": "Karşıyaka"
+},
+"cadde-pilatestudyo-cankiri-merkez": {
+"c": "Çankırı",
+"f": "Cadde Pilatestüdyo",
+"s": "Çankırı Merkez"
 },
 "cag-pilates-studio-palandoken": {
 "c": "Erzurum",
@@ -1634,6 +1649,11 @@
 "f": "Eforma Fitness Club",
 "s": "Midyat"
 },
+"eg-pilates-studyo-erzincan-merkez": {
+"c": "Erzincan",
+"f": "EG Pilates Studyo",
+"s": "Erzincan Merkez"
+},
 "ego-pilates-studio-serdivan-serdivan": {
 "c": "Sakarya",
 "f": "Ego Pilates Studio | Serdivan",
@@ -1808,6 +1828,11 @@
 "c": "İstanbul",
 "f": "Esenyurt Kombi Servisi",
 "s": "Esenyurt"
+},
+"esinpilates-agri-merkez": {
+"c": "Ağrı",
+"f": "Esinpilates",
+"s": "Ağrı Merkez"
 },
 "eskisehir-aura-pilates-tepebasi": {
 "c": "Eskişehir",
@@ -2164,6 +2189,11 @@
 "f": "Fizyocore",
 "s": "Ortahisar"
 },
+"fizyoderolin-silopi": {
+"c": "Şırnak",
+"f": "Fizyoderolin",
+"s": "Silopi"
+},
 "fizyodiyet-cayeli": {
 "c": "Rize",
 "f": "Fizyodiyet",
@@ -2254,6 +2284,11 @@
 "f": "Fizyorenn Klinik Pilates",
 "s": "Çankaya"
 },
+"fizyos-saglikli-yasam-merkezi-siirt-merkez": {
+"c": "Siirt",
+"f": "Fizyos Sağlıklı Yaşam Merkezi",
+"s": "Siirt Merkez"
+},
 "fizyostar-pilates-merkezi-alanya": {
 "c": "Antalya",
 "f": "Fizyostar Pilates Merkezi",
@@ -2263,6 +2298,11 @@
 "c": "Antalya",
 "f": "Fizyot Spor Merkezi",
 "s": "Manavgat"
+},
+"fizyoterapist-bilal-sindag-silopi": {
+"c": "Şırnak",
+"f": "Fizyoterapist Bilal Şındağ",
+"s": "Silopi"
 },
 "fizyoterapist-duru-dogruer-afyonkarahisar-merkez": {
 "c": "Afyonkarahisar",
@@ -2859,6 +2899,11 @@
 "f": "Hedef Kombi Teknik Servis",
 "s": "Mamak"
 },
+"helin-alkan-pilates-studio-dogubayazit": {
+"c": "Ağrı",
+"f": "Helin Alkan Pilates Studio",
+"s": "Doğubayazıt"
+},
 "helin-pilates-mardin-artuklu": {
 "c": "Mardin",
 "f": "Helin Pilates Mardin",
@@ -3023,6 +3068,11 @@
 "c": "Nevşehir",
 "f": "İnayet Coşgun Pilates Akademi",
 "s": "Nevşehir Merkez"
+},
+"inci-life-pilates-studyo-erzincan-merkez": {
+"c": "Erzincan",
+"f": "İnci Life Pilates Stüdyo",
+"s": "Erzincan Merkez"
 },
 "inci-pilates-studio-bandirma": {
 "c": "Balıkesir",
@@ -4029,6 +4079,11 @@
 "f": "Moonfit Studio",
 "s": "Sancaktepe"
 },
+"moonlight-pilates-erzincan-merkez": {
+"c": "Erzincan",
+"f": "Moonlıght Pılates",
+"s": "Erzincan Merkez"
+},
 "moonlight-pilates-studio-pendik": {
 "c": "İstanbul",
 "f": "Moonlight Pilates Studio",
@@ -4068,6 +4123,11 @@
 "c": "İstanbul",
 "f": "Motion Pilates Studio",
 "s": "Bağcılar"
+},
+"motus-pilates-erzincan-merkez": {
+"c": "Erzincan",
+"f": "Motus Pilates",
+"s": "Erzincan Merkez"
 },
 "mov-training-studio-yesilyurt": {
 "c": "Malatya",
@@ -4464,6 +4524,11 @@
 "f": "Olimpias Spor Merkezi",
 "s": "Kartepe"
 },
+"olympus-vip-studyo-burdur-merkez": {
+"c": "Burdur",
+"f": "Olympus Vip Stüdyo",
+"s": "Burdur Merkez"
+},
 "one-yoga-home-biga": {
 "c": "Çanakkale",
 "f": "One Yoga Home",
@@ -4613,6 +4678,11 @@
 "c": "İstanbul",
 "f": "Parla Klima",
 "s": "Arnavutköy"
+},
+"parla-pilates-studio-sinop-merkez": {
+"c": "Sinop",
+"f": "Parla Pilates Studio",
+"s": "Sinop Merkez"
 },
 "parla-pilates-studyo-izmir-konak": {
 "c": "İzmir",
@@ -5209,6 +5279,11 @@
 "f": "Pt Şengül Kaya Pilates Stüdyo",
 "s": "Alanya"
 },
+"ptstudio-mus-merkez": {
+"c": "Muş",
+"f": "Ptstudio",
+"s": "Muş Merkez"
+},
 "pump-station-gym-pilates-gop-cankaya": {
 "c": "Ankara",
 "f": "Pump Statıon Gym Pilates Gop",
@@ -5578,6 +5653,11 @@
 "c": "Malatya",
 "f": "Sem Fit Pilates Stüdyosu",
 "s": "Yeşilyurt"
+},
+"sema-ada-sitti-siirt-merkez": {
+"c": "Siirt",
+"f": "Sema Ada Sitti",
+"s": "Siirt Merkez"
 },
 "sema-ece-pilates-studio-corlu": {
 "c": "Tekirdağ",
