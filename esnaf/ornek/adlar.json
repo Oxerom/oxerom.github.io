@@ -2224,6 +2224,11 @@
 "f": "Fizyohel Studıo Alanya",
 "s": "Alanya"
 },
+"fizyoigdir-gtos-agrisiz-yasam-igdir-merkez": {
+"c": "Iğdır",
+"f": "Fizyoığdır Gtos Ağrısız Yaşam",
+"s": "Iğdır Merkez"
+},
 "fizyokaps-beylikduzu": {
 "c": "İstanbul",
 "f": "Fizyokaps",
@@ -2238,6 +2243,11 @@
 "c": "İstanbul",
 "f": "Fizyolates Studio",
 "s": "Başakşehir"
+},
+"fizyolive-fizik-tedavi-merkezi-kilis-merkez": {
+"c": "Kilis",
+"f": "Fizyolive Fizik Tedavi Merkezi",
+"s": "Kilis Merkez"
 },
 "fizyolive-fizik-zonguldak-merkez": {
 "c": "Zonguldak",
@@ -4563,6 +4573,11 @@
 "c": "Konya",
 "f": "Oops Pilates Studio Konya",
 "s": "Selçuklu"
+},
+"optimal-fit-clinic-kilis-merkez": {
+"c": "Kilis",
+"f": "Optimal Fit Clinic",
+"s": "Kilis Merkez"
 },
 "opus-fitness-pt-studio-didim": {
 "c": "Aydın",
