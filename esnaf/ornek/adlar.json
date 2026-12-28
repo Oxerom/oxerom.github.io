@@ -124,6 +124,11 @@
 "f": "Alâ Pilates Stüdyo",
 "s": "Esenler"
 },
+"alacati-pilates-art-cesme": {
+"c": "İzmir",
+"f": "Alaçatı Pilates & Art",
+"s": "Çeşme"
+},
 "alba-pilates-studio-esenler": {
 "c": "İstanbul",
 "f": "Alba Pilates Studio",
@@ -278,6 +283,11 @@
 "c": "Ankara",
 "f": "Arı Pilates Stüdyo",
 "s": "Keçiören"
+},
+"arjin-pilates-studio-selcuk": {
+"c": "İzmir",
+"f": "Arjin Pilates Studio",
+"s": "Selçuk"
 },
 "armagan-reformer-beauty-alanya": {
 "c": "Antalya",
@@ -1728,6 +1738,11 @@
 "c": "Şanlıurfa",
 "f": "Emaysi Pilates Studio",
 "s": "Viranşehir"
+},
+"emel-s-studio-pilates-yoga-cesme": {
+"c": "İzmir",
+"f": "Emel's Studio Pilates Yoga",
+"s": "Çeşme"
 },
 "en-pilates-studio-esenyurt": {
 "c": "İstanbul",
@@ -3429,6 +3444,11 @@
 "f": "Kübra Yüzbaşıoğlu Pilates",
 "s": "Meram"
 },
+"kugu-pilates-serpil-arikan-cesme": {
+"c": "İzmir",
+"f": "Kuğu Pilates Serpil Arıkan",
+"s": "Çeşme"
+},
 "kuka-pilates-studio-bahcelievler": {
 "c": "İstanbul",
 "f": "Kuka Pilates Studio",
@@ -4274,6 +4294,11 @@
 "f": "Naz Pilates Akademi",
 "s": "Marmaris"
 },
+"nazli-yenigol-pilates-studio-cesme": {
+"c": "İzmir",
+"f": "Nazlı Yenigöl Pilates Studio",
+"s": "Çeşme"
+},
 "nb-fit-pilates-reformer-studio-cankaya": {
 "c": "Ankara",
 "f": "NB Fit Pilates-Reformer Studio",
@@ -4538,6 +4563,11 @@
 "c": "Burdur",
 "f": "Olympus Vip Stüdyo",
 "s": "Burdur Merkez"
+},
+"om-pilates-munevver-kaya-karaburun": {
+"c": "İzmir",
+"f": "OM Pilates & Münevver Kaya",
+"s": "Karaburun"
 },
 "one-yoga-home-biga": {
 "c": "Çanakkale",
@@ -5073,11 +5103,6 @@
 "c": "İzmir",
 "f": "Pilates UP Studio",
 "s": "Aliağa"
-},
-"pilates-uskudar-uskudar": {
-"c": "İstanbul",
-"f": "Pilates Üsküdar",
-"s": "Üsküdar"
 },
 "pilates-with-beyza-akgun-pendik": {
 "c": "İstanbul",
@@ -6383,6 +6408,11 @@
 "c": "Ankara",
 "f": "The Pilatesclass Studio",
 "s": "Etimesgut"
+},
+"the-reformer-studio-by-asena-cumra": {
+"c": "Konya",
+"f": "The Reformer Studio By Asena",
+"s": "Çumra"
 },
 "the-straps-pilates-studio-cankaya": {
 "c": "Ankara",
