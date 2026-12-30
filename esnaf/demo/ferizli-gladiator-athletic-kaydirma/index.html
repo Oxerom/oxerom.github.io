@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gladiator Athletic Club | Ferizli Fitness, Personal Training ve Reformer Pilates</title>
+<link rel="icon" type="image/png" href="gorsel/logo.png">
+<meta name="description" content="Gladiator Athletic Club – Ferizli, Sakarya. 700 m² kulüp: fitness, personal training, reformer pilates, mobilite ve kadınlara özel PT stüdyo.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --zemin:#050608; --zemin2:#0b0d11; --kart:#0f1217; --cizgi:#1d222b;
+  --yazi:#e9ecf1; --soluk:#8d95a3; --gumus:#c9ced6;
+  --mavi:#2b7bff; --mavi2:#5aa0ff;
+  --baslik:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --govde:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--zemin);color:var(--yazi);font-family:var(--govde);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.sar{max-width:1180px;margin:0 auto;padding:0 24px}
+.ust-etiket{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--mavi2);font-weight:600}
+h1,h2,h3{font-family:var(--baslik);font-style:italic;font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:.005em}
+h2{font-size:clamp(38px,6vw,68px);margin:14px 0 18px}
+h2 em,h1 em{font-style:italic;color:var(--mavi)}
+.gumus{background:linear-gradient(180deg,#ffffff 0%,#c9ced6 45%,#7f8894 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+p.giris{color:var(--soluk);max-width:620px;font-size:17px}
+section{padding:96px 0;position:relative}
+.dgm{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font-family:var(--baslik);font-weight:700;font-size:17px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--mavi);background:var(--mavi);color:#fff;transition:.2s;cursor:pointer}
+.dgm:hover{background:#1863e6;border-color:#1863e6}
+.dgm.bos{background:transparent;border-color:#39414e;color:var(--yazi)}
+.dgm.bos:hover{border-color:var(--mavi);color:var(--mavi2)}
+
+/* ÜST MENÜ */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(5,6,8,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--cizgi)}
+.menu{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marka{display:flex;align-items:center;gap:12px}
+.marka img{width:44px;height:44px;mix-blend-mode:lighten}
+.marka b{font-family:var(--baslik);font-style:italic;font-weight:800;font-size:24px;letter-spacing:.2em}
+.marka span{display:block;font-size:9px;letter-spacing:.42em;color:var(--soluk);margin-top:-4px}
+nav{display:flex;gap:30px;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gumus)}
+nav a:hover{color:var(--mavi2)}
+.menu .dgm{padding:10px 18px;font-size:14px}
+
+/* GİRİŞ */
+.giris-alan{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:150px 0 0;overflow:hidden;
+  background:
+    radial-gradient(900px 500px at 82% 18%,rgba(43,123,255,.20),transparent 62%),
+    radial-gradient(700px 500px at 5% 95%,rgba(43,123,255,.08),transparent 60%),
+    linear-gradient(180deg,#07090c,#050608)}
+.giris-foto{position:absolute;top:0;right:0;bottom:0;width:54%;pointer-events:none}
+.giris-foto img,.giris-foto video{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;filter:saturate(.9) contrast(1.05)}
+.giris-foto::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,#050608 0%,rgba(5,6,8,.72) 28%,rgba(5,6,8,.15) 62%,rgba(5,6,8,.35) 100%),
+  linear-gradient(180deg,rgba(5,6,8,.55) 0%,transparent 22%,transparent 62%,#050608 100%)}
+.led{position:absolute;inset:0;pointer-events:none;overflow:hidden;display:none}
+.led i{position:absolute;height:3px;width:46vw;background:linear-gradient(90deg,transparent,#dfe9ff 20%,#fff 50%,#dfe9ff 80%,transparent);box-shadow:0 0 18px 3px rgba(120,170,255,.55);opacity:.5;transform:rotate(-24deg);transform-origin:left center}
+.led i:nth-child(1){top:26%;left:48%}
+.led i:nth-child(2){top:44%;left:58%;width:38vw;opacity:.35}
+.led i:nth-child(3){top:62%;left:68%;width:30vw;opacity:.22}
+.led i:nth-child(4){top:12%;left:66%;width:28vw;opacity:.28}
+.dev-g{position:absolute;right:-3vw;bottom:-14vw;font-family:var(--baslik);font-style:italic;font-weight:800;font-size:62vw;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(201,206,214,.07);pointer-events:none;user-select:none}
+.giris-alan .sar{position:relative;z-index:2}
+h1{font-size:clamp(58px,11.5vw,168px);margin:18px 0 26px}
+.giris-alan p{color:var(--gumus);font-size:clamp(16px,1.7vw,20px);max-width:560px}
+.dgmler{display:flex;gap:14px;flex-wrap:wrap;margin:34px 0 70px}
+.bilgi-serit{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--cizgi);position:relative;z-index:2}
+.bilgi-serit div{padding:26px 24px 30px;border-right:1px solid var(--cizgi)}
+.bilgi-serit div:last-child{border-right:0}
+.bilgi-serit small{display:block;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--soluk);margin-bottom:6px}
+.bilgi-serit strong{font-family:var(--baslik);font-style:italic;font-weight:800;font-size:clamp(22px,2.6vw,32px);text-transform:uppercase;line-height:1.05}
+.bilgi-serit strong.m{color:var(--mavi2)}
+
+/* KAYAN ŞERİT */
+.kayan{border-block:1px solid var(--cizgi);background:var(--zemin2);overflow:hidden;padding:16px 0}
+.kayan div{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:kay 38s linear infinite;font-family:var(--baslik);font-style:italic;font-weight:800;font-size:22px;letter-spacing:.12em;text-transform:uppercase;color:var(--gumus)}
+.kayan span::after{content:"";display:inline-block;width:26px;height:3px;background:var(--mavi);margin-left:44px;vertical-align:middle;transform:skewX(-24deg)}
+@keyframes kay{to{transform:translateX(-50%)}}
+
+/* KULÜP */
+.iki{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:start}
+.soz{font-family:var(--baslik);font-style:italic;font-weight:700;font-size:clamp(24px,2.8vw,34px);line-height:1.15;text-transform:uppercase;border-left:3px solid var(--mavi);padding-left:22px;margin-top:34px;color:var(--gumus)}
+.degerler{display:grid;gap:0;border-top:1px solid var(--cizgi)}
+.degerler div{padding:26px 0;border-bottom:1px solid var(--cizgi);display:grid;grid-template-columns:54px 1fr;gap:6px 14px}
+.degerler i{font-family:var(--baslik);font-style:italic;font-weight:800;font-size:26px;color:var(--mavi);grid-row:span 2}
+.degerler h3{font-size:26px}
+.degerler p{color:var(--soluk);font-size:15px}
+
+/* ALANLAR */
+#alanlar{background:var(--zemin2);border-block:1px solid var(--cizgi)}
+.kartlar{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--cizgi);border:1px solid var(--cizgi);margin-top:48px}
+.kart{background:var(--kart);padding:36px 30px 34px;position:relative;overflow:hidden;transition:.25s;min-height:250px}
+.kart::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--mavi);transition:.3s}
+.kart:hover{background:#12161d}
+.kart:hover::before{width:100%}
+.kart .no{font-family:var(--baslik);font-style:italic;font-weight:800;font-size:15px;letter-spacing:.2em;color:var(--mavi2)}
+.kart h3{font-size:34px;margin:14px 0 12px}
+.kart p{color:var(--soluk);font-size:15px}
+.kart .rozet{display:inline-block;margin-top:16px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--mavi);color:var(--mavi2);padding:5px 10px}
+
+/* GALERİ */
+.galeri{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:250px;gap:10px;margin-top:44px}
+.galeri figure{position:relative;border:1px solid var(--cizgi);overflow:hidden;display:flex;align-items:flex-end;padding:16px;
+  background:linear-gradient(155deg,#141922 0%,#0a0c10 60%)}
+.galeri figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(5,6,8,.88) 100%);pointer-events:none}
+.galeri figure:hover img{transform:scale(1.04)}
+.galeri figure:nth-child(1){grid-column:span 2;grid-row:span 2}
+.galeri figure:nth-child(4){grid-column:span 2}
+.galeri figcaption{position:relative;z-index:2;font-family:var(--baslik);font-style:italic;font-weight:800;font-size:20px;text-transform:uppercase;letter-spacing:.06em}
+.galeri figcaption small{display:block;font-family:var(--govde);font-style:normal;font-weight:500;font-size:10.5px;letter-spacing:.22em;color:var(--soluk);margin-top:2px}
+.galeri img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+
+/* PİLATES PAKET */
+#pilates{background:
+  radial-gradient(700px 380px at 12% 10%,rgba(43,123,255,.14),transparent 62%),var(--zemin)}
+.paketler{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+.paket{border:1px solid var(--cizgi);background:var(--kart);padding:26px 24px;border-left:3px solid var(--mavi)}
+.paket small{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--soluk)}
+.paket strong{display:block;font-family:var(--baslik);font-style:italic;font-weight:800;font-size:44px;line-height:1.05;margin-top:6px}
+.paket span{font-size:13.5px;color:var(--mavi2)}
+.not{color:var(--soluk);font-size:13.5px;margin-top:18px}
+
+/* BÖLGE */
+.bolge{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.bolge span{border:1px solid #2a313c;padding:9px 16px;font-family:var(--baslik);font-weight:700;font-size:17px;letter-spacing:.14em;text-transform:uppercase;color:var(--gumus)}
+
+/* İLETİŞİM */
+#iletisim{background:var(--zemin2);border-top:1px solid var(--cizgi)}
+.satirlar{margin-top:30px;border-top:1px solid var(--cizgi)}
+.satirlar a,.satirlar div{display:flex;justify-content:space-between;gap:20px;padding:17px 0;border-bottom:1px solid var(--cizgi);font-size:15.5px}
+.satirlar small{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--soluk);padding-top:3px;flex:none}
+.satirlar b{font-weight:500;text-align:right}
+.satirlar a:hover b{color:var(--mavi2)}
+form{background:var(--kart);border:1px solid var(--cizgi);padding:34px 30px}
+form h3{font-size:34px;margin-bottom:6px}
+form p{color:var(--soluk);font-size:14.5px;margin-bottom:22px}
+label{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--soluk);margin:16px 0 7px}
+input,select{width:100%;background:#090b0f;border:1px solid #262c36;color:var(--yazi);padding:14px;font:inherit;border-radius:0;outline:none}
+input:focus,select:focus{border-color:var(--mavi)}
+form .dgm{width:100%;justify-content:center;margin-top:24px}
+.harita{margin-top:60px;border:1px solid var(--cizgi);height:360px;filter:grayscale(1) invert(.92) contrast(.9) hue-rotate(180deg)}
+.harita iframe{width:100%;height:100%;border:0;display:block}
+
+footer{padding:44px 0 34px;border-top:1px solid var(--cizgi);color:var(--soluk);font-size:13.5px}
+footer .sar{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+footer a{color:var(--gumus)}
+footer a:hover{color:var(--mavi2)}
+.wa-sabit{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 26px rgba(0,0,0,.5)}
+.wa-sabit svg{width:30px;height:30px;fill:#fff}
+
+/* KAYDIRMALI GİRİŞ: sayfa kaydırıldıkça video ilerler */
+.giris-alan.kaydirmali{display:block;height:480vh;min-height:0;padding:0;overflow:visible}
+.kaydirmali .sahne{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;
+  background:
+    radial-gradient(900px 500px at 82% 18%,rgba(43,123,255,.20),transparent 62%),
+    linear-gradient(180deg,#07090c,#050608)}
+.kaydirmali .kusak{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-end;opacity:0;visibility:hidden}
+.kaydirmali .kusak.bas{opacity:1;visibility:visible}
+.kaydirmali .kusak .sar{width:100%;padding-bottom:9vh}
+.kaydirmali .dgmler{margin-bottom:0}
+.kaydirmali .buyuk{font-family:var(--baslik);font-style:italic;font-weight:800;text-transform:uppercase;line-height:.95;font-size:clamp(36px,5.4vw,80px);margin:14px 0 20px}
+.kaydirmali h1{font-size:clamp(38px,5.8vw,86px);margin:14px 0 22px}
+.kaydirmali .giris-foto video{object-position:50% 50%}
+@media(min-width:901px){
+  /* dikey video kırpılmadan, sağda tam boy; yazı solda kalır, görüntünün üstüne binmez */
+  .kaydirmali .giris-foto{top:68px;bottom:auto;left:auto;right:max(24px,calc((100vw - 1180px)/2 + 24px));height:calc(100vh - 68px);height:calc(100svh - 68px);width:auto;aspect-ratio:9/16}
+  .kaydirmali .giris-foto::after{background:linear-gradient(180deg,transparent 78%,rgba(5,6,8,.55) 100%)}
+  .kaydirmali .kusak .sar>*{max-width:calc(100% - (100vh - 68px)*.5625 - 40px)}
+}
+.kaydirmali .buyuk em{font-style:italic;color:var(--mavi2)}
+.kaydirmali h1,.kaydirmali .buyuk,.kaydirmali .kusak p{text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.ilerleme{position:absolute;left:0;bottom:0;height:3px;width:100%;z-index:3;background:var(--mavi);transform-origin:left center;transform:scaleX(0)}
+.asagi{position:absolute;right:96px;bottom:28px;z-index:3;display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gumus)}
+.asagi i{width:1px;height:34px;background:linear-gradient(180deg,var(--mavi2),transparent);animation:asagi 1.6s ease-in-out infinite}
+@keyframes asagi{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}100%{transform:scaleY(1);opacity:0}}
+.serit-alt{border-bottom:1px solid var(--cizgi);background:#050608}
+
+@media(max-width:900px){
+  .kaydirmali .kusak .sar{padding-bottom:64px}
+  .kaydirmali .giris-foto::after{background:linear-gradient(180deg,rgba(5,6,8,.45) 0%,rgba(5,6,8,.05) 24%,rgba(5,6,8,.1) 42%,rgba(5,6,8,.82) 74%,#050608 100%)}
+  .asagi{display:none}
+  nav{display:none}
+  section{padding:68px 0}
+  .giris-alan{padding-top:120px;min-height:auto}
+  .bilgi-serit{grid-template-columns:1fr 1fr}
+  .bilgi-serit div:nth-child(2){border-right:0}
+  .bilgi-serit div:nth-child(-n+2){border-bottom:1px solid var(--cizgi)}
+  .iki{grid-template-columns:1fr;gap:44px}
+  .kartlar{grid-template-columns:1fr}
+  .kart{min-height:0}
+  .galeri{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .giris-foto{width:100%}
+  .giris-foto::after{background:linear-gradient(180deg,rgba(5,6,8,.42) 0%,rgba(5,6,8,.5) 55%,#050608 100%)}
+  .paketler{grid-template-columns:1fr 1fr}
+  .dgmler .dgm{flex:1 1 100%;justify-content:center}
+  .marka span{display:none}
+  .led i{width:80vw}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sar menu">
+    <a class="marka" href="#ust" aria-label="Gladiator Athletic Club">
+      <img src="gorsel/logo.png" alt="" width="44" height="44">
+      <div><b class="gumus">GLADIATOR</b><span>ATHLETIC CLUB</span></div>
+    </a>
+    <nav>
+      <a href="#kulup">Kulüp</a>
+      <a href="#alanlar">Alanlarımız</a>
+      <a href="#pilates">Pilates</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="dgm" href="https://wa.me/905385467054?text=Merhaba%2C%20%C3%BCyelik%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bilgi Al</a>
+  </div>
+</header>
+
+<section class="giris-alan kaydirmali" id="ust">
+  <div class="sahne">
+    <div class="giris-foto"><video data-src="video/kosu-kol-bacak.mp4" poster="video/kosu-kol-bacak.jpg" muted playsinline preload="none" aria-label="Gladiator Athletic Club tanıtım videosu" tabindex="-1"></video></div>
+    <div class="kusak bas" data-a="0" data-b="0.20">
+      <div class="sar">
+        <div class="ust-etiket">Gladiator Athletic Club · Ferizli / Sakarya</div>
+        <h1><span class="gumus">Bilimle planla.</span><br><em>Güçlü yaşa.</em></h1>
+        <p>Bir spor salonundan fazlası, bir yaşam kültürü. Fitness, personal training ve reformer pilates tek çatı altında.</p>
+        <div class="dgmler">
+          <a class="dgm" href="#iletisim">Üyelik Bilgisi Al <span>→</span></a>
+          <a class="dgm bos" href="#alanlar">Kulübü Keşfet <span>→</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="kusak" data-a="0.26" data-b="0.58">
+      <div class="sar">
+        <div class="ust-etiket">Kulüp alanı</div>
+        <div class="buyuk"><span class="gumus">700 m²</span><br><em>antrenman alanı.</em></div>
+        <p>Kardiyo bölümü, serbest ağırlık alanı ve makine parkuru aynı salonda.</p>
+      </div>
+    </div>
+    <div class="kusak" data-a="0.64" data-b="0.84">
+      <div class="sar">
+        <div class="ust-etiket">Tek çatı altında</div>
+        <div class="buyuk"><span class="gumus">Fitness.</span><br><em>Personal training.</em><br><span class="gumus">Pilates.</span></div>
+      </div>
+    </div>
+    <div class="kusak" data-a="0.88" data-b="1">
+      <div class="sar">
+        <div class="ust-etiket">Ferizli / Sakarya</div>
+        <div class="buyuk"><span class="gumus">Sıra</span> <em>sende.</em></div>
+        <div class="dgmler">
+          <a class="dgm" href="#iletisim">Üyelik Bilgisi Al <span>→</span></a>
+          <a class="dgm bos" href="#alanlar">Kulübü Keşfet <span>→</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="asagi" aria-hidden="true">Kaydır <i></i></div>
+    <div class="ilerleme" aria-hidden="true"></div>
+  </div>
+</section>
+<section class="serit-alt" style="padding:0">
+  <div class="sar">
+    <div class="bilgi-serit" style="border-top:0">
+      <div><small>Lokasyon</small><strong>Ferizli / Sakarya</strong></div>
+      <div><small>Kulüp alanı</small><strong>700 m²</strong></div>
+      <div><small>Google puanı</small><strong>4,7 <span style="font-size:.55em;color:var(--soluk)">/ 41 yorum</span></strong></div>
+      <div><small>Yaklaşım</small><strong class="m">Bilimsel antrenman</strong></div>
+    </div>
+  </div>
+</section>
+
+<div class="kayan" aria-hidden="true">
+  <div>
+    <span>Fitness</span><span>Personal Training</span><span>Reformer Pilates</span><span>Mobilite</span><span>Kadınlara Özel PT Studio</span><span>Fonksiyonel Antrenman</span>
+    <span>Fitness</span><span>Personal Training</span><span>Reformer Pilates</span><span>Mobilite</span><span>Kadınlara Özel PT Studio</span><span>Fonksiyonel Antrenman</span>
+  </div>
+</div>
+
+<section id="kulup">
+  <div class="sar iki">
+    <div>
+      <div class="ust-etiket">Kulüp</div>
+      <h2><span class="gumus">Standartları takip etmiyoruz.</span> <em>Yükseltiyoruz.</em></h2>
+      <p class="giris">Biz sadece spor yapılan bir alan değil; gelişimin, motivasyonun ve birlikteliğin merkezini oluşturuyoruz. Farklı hedefler, farklı hikâyeler, ortak bir tutku.</p>
+      <div class="soz">Bilimsel yaklaşım,<br>gerçek sonuçlar.</div>
+      <div class="bolge">
+        <span>Ferizli</span><span>Söğütlü</span><span>Kaynarca</span><span>Kuzey Sakarya</span>
+      </div>
+    </div>
+    <div class="degerler">
+      <div><i>01</i><h3 class="gumus">Disiplin</h3><p>Güç, disiplin ve istikrarın buluştuğu yer. Her antrenman, daha iyi bir versiyonunuza atılan adımdır.</p></div>
+      <div><i>02</i><h3 class="gumus">Bilimsel antrenman</h3><p>Profesyonel yaklaşım ve hedefe göre planlanan çalışma; gelişiminizi ertelemeyin.</p></div>
+      <div><i>03</i><h3 class="gumus">Topluluk</h3><p>Aynı tutkuyu paylaşan güçlü bir topluluk. Bölgenin spor standardını birlikte değiştiriyoruz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="alanlar">
+  <div class="sar">
+    <div class="ust-etiket">Alanlarımız</div>
+    <h2><span class="gumus">700 m². Tek çatı.</span> <em>Altı alan.</em></h2>
+    <p class="giris">Modern ekipman, ferah ve gün ışığı alan bir salon. Hedefiniz ne olursa olsun çalışacağınız alan hazır.</p>
+    <div class="kartlar">
+      <div class="kart"><div class="no">01</div><h3>Fitness</h3><p>Makine parkuru, kablo istasyonları, serbest ağırlık alanı ve koşu bantlarıyla tam donanımlı salon.</p></div>
+      <div class="kart"><div class="no">02</div><h3>Personal Training</h3><p>Antrenör eşliğinde birebir çalışma. Program, hedefinize ve seviyenize göre hazırlanır.</p></div>
+      <div class="kart"><div class="no">03</div><h3>Reformer Pilates</h3><p>Modern stüdyo atmosferinde, profesyonel antrenör eşliğinde reformer pilates. Duruş, merkez bölge ve esneklik.</p></div>
+      <div class="kart"><div class="no">04</div><h3>Mobilite</h3><p>Mat destekli mobilite çalışmalarıyla hareket açıklığınızı artırın, daha rahat hareket edin.</p></div>
+      <div class="kart"><div class="no">05</div><h3>Kadınlara Özel PT Studio</h3><p>Yalnızca kadın üyeler için ayrılmış, birebir antrenman yapılan özel stüdyo.</p><span class="rozet">Kadınlara özel</span></div>
+      <div class="kart"><div class="no">06</div><h3>Fonksiyonel Alan</h3><p>Fonksiyonel antrenman için ayrılmış bölüm ve kum torbası köşesi; kondisyon ve güç bir arada.</p></div>
+    </div>
+
+    <div class="galeri">
+      <figure><img src="gorsel/makine-parkuru.jpg" alt="Gladiator Athletic Club makine parkuru" loading="lazy" style="object-position:50% 55%"><figcaption>Makine parkuru</figcaption></figure>
+      <figure><img src="gorsel/reformer.jpg" alt="Reformer pilates stüdyosu" loading="lazy" style="object-position:50% 60%"><figcaption>Reformer stüdyo</figcaption></figure>
+      <figure><img src="gorsel/kablo.jpg" alt="Kablo istasyonunda antrenman" loading="lazy" style="object-position:50% 22%"><figcaption>Kablo istasyonu</figcaption></figure>
+      <figure><img src="gorsel/agirlik.jpg" alt="Ağırlık alanı" loading="lazy" style="object-position:50% 48%"><figcaption>Ağırlık alanı</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="pilates">
+  <div class="sar">
+    <div class="ust-etiket">Reformer Pilates · 2027 üyelik paketleri</div>
+    <h2><span class="gumus">Gücün, dengenin ve</span> <em>zarafetin buluştuğu yer.</em></h2>
+    <p class="giris">Uzman eğitmen eşliğinde reformer pilates ve mat destekli mobilite çalışmaları. Kendinize zaman ayırın, hareketin farkını hissedin.</p>
+    <div class="paketler">
+      <div class="paket"><small>1 Ay</small><strong class="gumus">2.000 TL</strong><span>&nbsp;</span></div>
+      <div class="paket"><small>2 Ay</small><strong class="gumus">3.600 TL</strong><span>Aylık 1.800 TL</span></div>
+      <div class="paket"><small>3 Ay</small><strong class="gumus">5.100 TL</strong><span>Aylık 1.700 TL</span></div>
+      <div class="paket"><small>6 Ay</small><strong class="gumus">9.000 TL</strong><span>Aylık 1.500 TL</span></div>
+    </div>
+    <p class="not">Fitness ve personal training üyelikleri ile güncel kontenjan için WhatsApp'tan yazabilirsiniz.</p>
+  </div>
+</section>
+
+<section id="iletisim">
+  <div class="sar iki">
+    <div>
+      <div class="ust-etiket">İletişim</div>
+      <h2><span class="gumus">Değişim</span> <em>bugün başlasın.</em></h2>
+      <p class="giris">Kulübü gezmek, üyelik ve ders saatlerini öğrenmek için bize yazın.</p>
+      <div class="satirlar">
+        <a href="https://wa.me/905385467054" target="_blank" rel="noopener"><small>WhatsApp</small><b>0538 546 70 54</b></a>
+        <a href="tel:+905385467054"><small>Telefon</small><b>0538 546 70 54</b></a>
+        <a href="https://www.instagram.com/gladiator_athletic_club/" target="_blank" rel="noopener"><small>Instagram</small><b>@gladiator_athletic_club</b></a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Gladiator+Athletic+Club+Ferizli&query_place_id=ChIJyRjRJaDlnUARVbx1UfvrhJk" target="_blank" rel="noopener"><small>Adres</small><b>Kemalpaşa, 111. Sk. Z101<br>Ferizli / Sakarya</b></a>
+        <div><small>Çalışma saatleri</small><b>Güncel saatler için WhatsApp'tan sorun</b></div>
+      </div>
+    </div>
+    <form id="waform">
+      <h3 class="gumus">Bilgi isteyin</h3>
+      <p>Formu doldurun, mesajınız WhatsApp'ta hazır açılsın.</p>
+      <label for="ad">Adınız</label>
+      <input id="ad" required autocomplete="name" placeholder="Adınız Soyadınız">
+      <label for="ilgi">İlgilendiğiniz alan</label>
+      <select id="ilgi">
+        <option>Fitness üyeliği</option>
+        <option>Personal Training</option>
+        <option>Reformer Pilates</option>
+        <option>Mobilite</option>
+        <option>Kadınlara Özel PT Studio</option>
+      </select>
+      <button class="dgm" type="submit">WhatsApp'tan Gönder →</button>
+    </form>
+  </div>
+  <div class="sar">
+    <div class="harita">
+      <iframe loading="lazy" title="Gladiator Athletic Club konum" src="https://www.google.com/maps?q=Gladiator+Athletic+Club+Ferizli+Sakarya&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="sar">
+    <div>© 2026 Gladiator Athletic Club · Ferizli / Sakarya</div>
+    <div>Bu site <a href="https://sentaweb.com" target="_blank" rel="noopener">Senta Web</a> tarafından hazırlanmıştır</div>
+  </div>
+</footer>
+
+<a class="wa-sabit" href="https://wa.me/905385467054" target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm0 18.200a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-3 .78.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.25-.12-1.460-.72-1.690-.8-.23-.090-.390-.120-.560.120-.160.250-.640.800-.780.970-.150.160-.290.180-.540.060a6.700 6.700 0 0 1-3.340-2.920c-.250-.430.250-.400.720-1.340.080-.160.040-.300-.020-.430-.060-.120-.560-1.340-.760-1.840-.2-.480-.410-.420-.560-.420h-.480c-.160 0-.430.060-.660.300-.230.250-.860.840-.860 2.060 0 1.210.880 2.380 1 2.550.130.160 1.740 2.660 4.220 3.730 1.570.680 2.180.740 2.970.620.480-.070 1.460-.600 1.670-1.170.2-.580.2-1.070.140-1.170-.060-.110-.220-.170-.470-.290z"/></svg>
+</a>
+
+<script>
+document.getElementById('waform').addEventListener('submit',function(e){
+  e.preventDefault();
+  var ad=document.getElementById('ad').value.trim(), ilgi=document.getElementById('ilgi').value;
+  var m='Merhaba, ben '+ad+'. '+ilgi+' hakkında bilgi almak istiyorum.';
+  window.open('https://wa.me/905385467054?text='+encodeURIComponent(m),'_blank');
+});
+
+// Kaydırmalı giriş: sayfa kaydırıldıkça video ilerler (kendiliğinden oynamaz)
+(function(){
+  var sec=document.getElementById('ust'), video=sec.querySelector('video');
+  var cubuk=sec.querySelector('.ilerleme'), asagi=sec.querySelector('.asagi');
+  var kusaklar=[].map.call(sec.querySelectorAll('.kusak'),function(el){return {el:el,a:+el.dataset.a,b:+el.dataset.b,son:-1}});
+  var sure=8.8, hedef=0, gorunen=0, sonCizilen=-1, calisiyor=false, ekranda=true, sonTs=0, seekMesgul=false, bekleyen=-1;
+  function bagla(u){video.preload='auto';video.src=u;video.load()}
+  // tamamı belleğe alınır: parça parça indirirken kaydırma takılmasın
+  fetch(video.dataset.src).then(function(r){if(!r.ok)throw 0;return r.blob()})
+    .then(function(b){bagla(URL.createObjectURL(b))})
+    .catch(function(){bagla(video.dataset.src)});
+  video.addEventListener('loadedmetadata',function(){if(video.duration)sure=video.duration;sonCizilen=-1;uyandir()});
+  video.addEventListener('seeking',function(){seekMesgul=true});
+  video.addEventListener('seeked',function(){seekMesgul=false;if(bekleyen>=0){var t=bekleyen;bekleyen=-1;zamanYaz(t)}});
+  video.addEventListener('error',function(){seekMesgul=false});
+  function zamanYaz(t){
+    if(video.readyState<1)return;
+    if(seekMesgul){bekleyen=t;return}
+    try{video.currentTime=t}catch(e){}
+  }
+  function ilerleme(){
+    var r=sec.getBoundingClientRect(), h=r.height-innerHeight;
+    return h<=0?0:Math.min(1,Math.max(0,-r.top/h));
+  }
+  function ss(a,b,x){x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)}
+  function kusakGuncelle(p){
+    for(var i=0;i<kusaklar.length;i++){
+      var k=kusaklar[i], f=Math.min(0.05,(k.b-k.a)/3);
+      var g=(i===0?1:ss(k.a,k.a+f,p))*(i===kusaklar.length-1?1:1-ss(k.b-f,k.b,p));
+      if(Math.abs(g-k.son)>0.01||(g===0&&k.son!==0)||(g===1&&k.son!==1)){
+        k.son=g;k.el.style.opacity=g.toFixed(3);k.el.style.visibility=g<0.01?'hidden':'visible';
+      }
+    }
+    cubuk.style.transform='scaleX('+p.toFixed(4)+')';
+    asagi.style.opacity=p>0.9?0:1;
+  }
+  function adim(ts){
+    if(!calisiyor)return;
+    var dt=sonTs?Math.min(ts-sonTs,100):16.7; sonTs=ts;
+    var p=ilerleme();
+    kusakGuncelle(p);
+    hedef=p*Math.max(0,sure-0.08);
+    gorunen+=(hedef-gorunen)*(1-Math.pow(1-0.16,dt/16.667));
+    if(Math.abs(hedef-gorunen)<0.003)gorunen=hedef;
+    if(Math.abs(gorunen-sonCizilen)>0.034||(gorunen===hedef&&sonCizilen!==gorunen)){sonCizilen=gorunen;zamanYaz(gorunen)}
+    if(gorunen===hedef){calisiyor=false;sonTs=0;return}
+    requestAnimationFrame(adim);
+  }
+  function uyandir(){if(!calisiyor&&ekranda){calisiyor=true;sonTs=0;requestAnimationFrame(adim)}}
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){es.forEach(function(e){ekranda=e.isIntersecting;if(ekranda)uyandir()})},{rootMargin:'120px'}).observe(sec);
+  }
+  addEventListener('scroll',uyandir,{passive:true});
+  addEventListener('resize',function(){sonCizilen=-1;uyandir()});
+  uyandir();
+})();
+</script>
+</body>
+</html>
