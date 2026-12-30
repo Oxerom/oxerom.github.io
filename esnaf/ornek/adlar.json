@@ -74,6 +74,16 @@
 "f": "Aden Pilates Studıo",
 "s": "Kayapınar"
 },
+"adenis-guzellik-altindag": {
+"c": "Ankara",
+"f": "Adenis Güzellik",
+"s": "Altındağ"
+},
+"adenya-guzellik-merkezi-altindag": {
+"c": "Ankara",
+"f": "Adenya Güzellik Merkezi",
+"s": "Altındağ"
+},
 "aderfia-reformer-pilates-midyat": {
 "c": "Mardin",
 "f": "Aderfia Reformer Pilates",
@@ -88,6 +98,11 @@
 "c": "Muğla",
 "f": "Afita Pilates Training Studio",
 "s": "Menteşe"
+},
+"afitap-guzellik-merkezi-kecioren": {
+"c": "Ankara",
+"f": "Afitap Güzellik Merkezi",
+"s": "Keçiören"
 },
 "ahenk-pilates-studyo-kepez": {
 "c": "Antalya",
@@ -153,6 +168,11 @@
 "c": "İstanbul",
 "f": "Aleyna Ayyıldız Pilates",
 "s": "Sarıyer"
+},
+"aleyna-kaya-makeup-studio-kahramankazan": {
+"c": "Ankara",
+"f": "Aleyna Kaya Makeup Studıo",
+"s": "Kahramankazan"
 },
 "aleyna-yilmazer-pilates-studyo-osmangazi": {
 "c": "Bursa",
@@ -229,6 +249,11 @@
 "f": "Anadolu Teknik",
 "s": "Sultanbeyli"
 },
+"anatolia-guzellik-sincan-sincan": {
+"c": "Ankara",
+"f": "Anatolia Güzellik Sincan",
+"s": "Sincan"
+},
 "angel-pilates-bayrampasa-bayrampasa": {
 "c": "İstanbul",
 "f": "Angel Pilates Bayrampaşa",
@@ -258,6 +283,11 @@
 "c": "Mardin",
 "f": "Anka Sanat Atölyesi",
 "s": "Artuklu"
+},
+"ankara-elif-guzellik-salonu-altindag": {
+"c": "Ankara",
+"f": "Ankara Elif Güzellik Salonu",
+"s": "Altındağ"
 },
 "ankara-kombi-bakim-tamir-etimesgut": {
 "c": "Ankara",
@@ -293,6 +323,11 @@
 "c": "Ankara",
 "f": "Arı Pilates Stüdyo",
 "s": "Keçiören"
+},
+"arin-guzellik-salonlari-yenimahalle": {
+"c": "Ankara",
+"f": "Arin Güzellik Salonları",
+"s": "Yenimahalle"
 },
 "arjin-pilates-studio-selcuk": {
 "c": "İzmir",
@@ -469,6 +504,11 @@
 "f": "Ats Teknik Kombi Servisi",
 "s": "Sultanbeyli"
 },
+"aura-beauty-center-cubuk": {
+"c": "Ankara",
+"f": "Aura Beauty Center",
+"s": "Çubuk"
+},
 "aura-fit-studio-yunusemre": {
 "c": "Manisa",
 "f": "Aura Fit Studio",
@@ -479,15 +519,30 @@
 "f": "Aura Form Pilates",
 "s": "Karacaören"
 },
+"aura-life-tunali-guzellik-cankaya": {
+"c": "Ankara",
+"f": "Aura Life Tunalı Güzellik",
+"s": "Çankaya"
+},
 "aura-pilates-studio-talas": {
 "c": "Kayseri",
 "f": "Aura Pilates Studio",
 "s": "Talas"
 },
+"auram-kuafor-etimesgut": {
+"c": "Ankara",
+"f": "Auram Kuaför",
+"s": "Etimesgut"
+},
 "aurawellness-pilates-darica": {
 "c": "Kocaeli",
 "f": "Aurawellness Pilates",
 "s": "Darıca"
+},
+"ay-guzellik-salonu-kecioren": {
+"c": "Ankara",
+"f": "Ay Güzellik Salonu",
+"s": "Keçiören"
 },
 "ay-sports-studio-karabaglar": {
 "c": "İzmir",
@@ -554,6 +609,11 @@
 "f": "Ayshe Pilates Studio",
 "s": "Çarşamba"
 },
+"aysima-turban-tasarim-cubuk": {
+"c": "Ankara",
+"f": "Aysima Türban Tasarım",
+"s": "Çubuk"
+},
 "aysu-pilates-studio-elbistan": {
 "c": "Kahramanmaraş",
 "f": "Aysu Pilates Studio",
@@ -593,6 +653,11 @@
 "c": "Malatya",
 "f": "B-Fit Malatya Fahrikayahan",
 "s": "Yeşilyurt"
+},
+"b-k-guzellik-merkezi-kecioren": {
+"c": "Ankara",
+"f": "B K Güzellik Merkezi",
+"s": "Keçiören"
 },
 "ba-pilates-studio-muratpasa": {
 "c": "Antalya",
@@ -674,6 +739,11 @@
 "f": "Baze Gym & Pilates",
 "s": "Beyoğlu"
 },
+"bb-barbie-beauty-kahramankazan": {
+"c": "Ankara",
+"f": "Bb Barbie Beauty",
+"s": "Kahramankazan"
+},
 "bb-pilates-studio-konak": {
 "c": "İzmir",
 "f": "BB Pilates Studio",
@@ -744,10 +814,20 @@
 "f": "Bene Vita Pilates Studio",
 "s": "Çankaya"
 },
+"bensu-tasbas-guzellik-salonu-polatli": {
+"c": "Ankara",
+"f": "Bensu Taşbaş Güzellik Salonu",
+"s": "Polatlı"
+},
 "berfin-yuce-pilates-tuzla": {
 "c": "İstanbul",
 "f": "Berfin Yüce Pilates",
 "s": "Tuzla"
+},
+"bergen-kizil-guzellik-salonu-cubuk": {
+"c": "Ankara",
+"f": "Bergen Kızıl Güzellik Salonu",
+"s": "Çubuk"
 },
 "besevler-pilates-ni-lufer": {
 "c": "Bursa",
@@ -828,6 +908,11 @@
 "c": "İstanbul",
 "f": "Bilgi Teknik | Kombi",
 "s": "Ataşehir"
+},
+"birsen-cagdas-estetik-mamak": {
+"c": "Ankara",
+"f": "Birsen Çağdaş Estetik",
+"s": "Mamak"
 },
 "bk-pilates-studio-bor": {
 "c": "Niğde",
@@ -1053,6 +1138,11 @@
 "c": "Bursa",
 "f": "Buse Nurluoğlu Yılık Pilates",
 "s": "Osmangazi̇"
+},
+"buse-yilmaz-beauty-kazan-kahramankazan": {
+"c": "Ankara",
+"f": "Buse Yılmaz Beauty Kazan",
+"s": "Kahramankazan"
 },
 "busra-dogan-pilates-studyo-kagithane": {
 "c": "İstanbul",
@@ -1354,6 +1444,11 @@
 "f": "DC Fizyoterapi",
 "s": "Kepez"
 },
+"dd-nail-beauty-cankaya": {
+"c": "Ankara",
+"f": "DD Nail & Beauty",
+"s": "Çankaya"
+},
 "dd-pilates-studio-karabaglar": {
 "c": "İzmir",
 "f": "Dd Pılates Studıo",
@@ -1403,6 +1498,11 @@
 "c": "İstanbul",
 "f": "Dengeli Nesiller Pilates",
 "s": "Küçükçekmece"
+},
+"deniz-damla-cukurambar-cankaya": {
+"c": "Ankara",
+"f": "Deniz Damla Çukurambar |",
+"s": "Çankaya"
 },
 "deniz-iklimlendirme-klima-menemen": {
 "c": "İzmir",
@@ -1458,6 +1558,11 @@
 "c": "İzmir",
 "f": "Devi Pilates Alsancak",
 "s": "Konak"
+},
+"diandra-kuafor-yenimahalle": {
+"c": "Ankara",
+"f": "Diandra Kuaför",
+"s": "Yenimahalle"
 },
 "didi-s-reformer-pilates-studio-muratpasa": {
 "c": "Antalya",
@@ -1649,6 +1754,11 @@
 "f": "Ebru Aydın Pilates Studio",
 "s": "Çiftlikköy"
 },
+"ebru-aydogan-makeup-kahramankazan": {
+"c": "Ankara",
+"f": "Ebru Aydoğan Makeup",
+"s": "Kahramankazan"
+},
 "ebru-guner-pilates-studyo-cerkezkoy": {
 "c": "Tekirdağ",
 "f": "Ebru Güner Pilates Stüdyo",
@@ -1674,6 +1784,11 @@
 "f": "Ecem Arlı Studıo Well",
 "s": "Menteşe"
 },
+"ecem-bayan-kuaforu-cubuk": {
+"c": "Ankara",
+"f": "Ecem Bayan Kuaförü",
+"s": "Çubuk"
+},
 "ed-pilates-izmit": {
 "c": "Kocaeli",
 "f": "ED Pilates",
@@ -1688,6 +1803,11 @@
 "c": "Ordu",
 "f": "Eda Pilates Fatsa",
 "s": "Fatsa"
+},
+"eda-yavas-beauty-altindag": {
+"c": "Ankara",
+"f": "Eda Yavaş Beauty",
+"s": "Altındağ"
 },
 "edirne-pilates-dilara-edirne-merkez": {
 "c": "Edirne",
@@ -1819,6 +1939,11 @@
 "f": "Eny Klinik Pilates Egzersiz",
 "s": "Güngören"
 },
+"epi-gold-life-akyurt": {
+"c": "Ankara",
+"f": "Epi Gold Life",
+"s": "Akyurt"
+},
 "er-dem-kombi-bakim-beypazari": {
 "c": "Ankara",
 "f": "Er&dem Kombi Bakım",
@@ -1868,6 +1993,11 @@
 "c": "Bursa",
 "f": "Erikli Desfit Pilates Studio",
 "s": "Yıldırım"
+},
+"erya-guzellik-kecioren": {
+"c": "Ankara",
+"f": "Erya Güzellik",
+"s": "Keçiören"
 },
 "erya-pilates-reformer-etimesgut": {
 "c": "Ankara",
@@ -1919,6 +2049,11 @@
 "f": "Esra Yıldırım Pilates Stüdyo",
 "s": "Derince"
 },
+"estada-guzellik-merkezi-cankaya": {
+"c": "Ankara",
+"f": "Estada Güzellik Merkezi",
+"s": "Çankaya"
+},
 "estalia-pilates-studyo-kumluca": {
 "c": "Antalya",
 "f": "Estalia Pilates Stüdyo",
@@ -1928,6 +2063,11 @@
 "c": "İzmir",
 "f": "Etkili Klima--Kombi Servisi",
 "s": "Karşıyaka"
+},
+"eva-guzellik-merkezi-etimesgut": {
+"c": "Ankara",
+"f": "Eva Güzellik Merkezi",
+"s": "Etimesgut"
 },
 "eva-pilates-studio-cankaya": {
 "c": "Ankara",
@@ -1943,6 +2083,11 @@
 "c": "İstanbul",
 "f": "Exodus Pilates",
 "s": "Ataşehir"
+},
+"eya-guzellik-merkezi-yenimahalle": {
+"c": "Ankara",
+"f": "Eya Güzellik Merkezi",
+"s": "Yenimahalle"
 },
 "eylem-pilates-studyo-aksu": {
 "c": "Antalya",
@@ -2048,6 +2193,11 @@
 "c": "Ankara",
 "f": "Fi Pilates",
 "s": "Gölbaşı"
+},
+"figen-guzellik-merkezi-cankaya": {
+"c": "Ankara",
+"f": "Figen Güzellik Merkezi",
+"s": "Çankaya"
 },
 "fight-club-48-marmaris-marmaris": {
 "c": "Muğla",
@@ -2519,6 +2669,11 @@
 "f": "Flextime Pilates Studio",
 "s": "Sultangazi"
 },
+"flora-guzellik-mamak": {
+"c": "Ankara",
+"f": "Flora Güzellik",
+"s": "Mamak"
+},
 "florya-pilates-studyo-saricam": {
 "c": "Adana",
 "f": "Florya Pilates Stüdyo",
@@ -2744,10 +2899,20 @@
 "f": "Gizem Üstünsoy Pilates Studio",
 "s": "Denizli Merkezefendi"
 },
+"gizem-yoruk-guzellik-bakim-yenimahalle": {
+"c": "Ankara",
+"f": "Gizem Yörük Güzellik & Bakım",
+"s": "Yenimahalle"
+},
 "gk-pilates-studio-fethiye-fethiye": {
 "c": "Muğla",
 "f": "Gk Pılates Studıo Fethıye",
 "s": "Fethiye"
+},
+"glam-life-epilasyon-mamak": {
+"c": "Ankara",
+"f": "Glam Life Epilasyon",
+"s": "Mamak"
 },
 "glint-pilates-studio-kucukcekmece": {
 "c": "İstanbul",
@@ -2763,6 +2928,11 @@
 "c": "Muğla",
 "f": "Glow Studio Fethiye",
 "s": "Fethiye"
+},
+"glow-up-beauty-studio-mamak": {
+"c": "Ankara",
+"f": "Glow Up Beauty Studio",
+"s": "Mamak"
 },
 "glow-up-pilates-studyosu-cankaya": {
 "c": "Ankara",
@@ -2804,6 +2974,11 @@
 "f": "Gold Gym Osmaniye",
 "s": "Osmaniye Merkez"
 },
+"gold-queen-vip-guzellik-mamak": {
+"c": "Ankara",
+"f": "Gold Queen VIP Güzellik",
+"s": "Mamak"
+},
 "gold-spor-ve-yasam-merkezi-batman-merkez": {
 "c": "Batman",
 "f": "Gold Spor ve Yaşam Merkezi",
@@ -2823,6 +2998,11 @@
 "c": "Nevşehir",
 "f": "Goncagül Dağdeviren Pilates",
 "s": "Nevşehir Merkez"
+},
+"gonul-aktas-guzellik-merkezi-kecioren": {
+"c": "Ankara",
+"f": "Gönül Aktaş Güzellik Merkezi",
+"s": "Keçiören"
 },
 "goodness-pilates-studio-buca": {
 "c": "İzmir",
@@ -2858,6 +3038,11 @@
 "c": "Ankara",
 "f": "Gül Pilates Stüdyosu",
 "s": "Pursaklar"
+},
+"gulay-unver-guzellik-salonu-mamak": {
+"c": "Ankara",
+"f": "Gülay Ünver Güzellik Salonu",
+"s": "Mamak"
 },
 "gulcan-cinar-pilates-studyosu-atakum": {
 "c": "Samsun",
@@ -2999,6 +3184,16 @@
 "f": "Hazal Pilates Studio",
 "s": "Atakum"
 },
+"hazal-sunal-beauty-cankaya": {
+"c": "Ankara",
+"f": "Hazal Sunal Beauty",
+"s": "Çankaya"
+},
+"hazelim-guzellik-bayan-kuafor-elmadag": {
+"c": "Ankara",
+"f": "Hazelim Güzellik Bayan Kuaför",
+"s": "Elmadağ"
+},
 "hd-studio-pilates-yunusemre": {
 "c": "Manisa",
 "f": "HD Studio Pilates",
@@ -3089,6 +3284,11 @@
 "f": "Hira Durak Pilates Studio",
 "s": "Turgutlu"
 },
+"hira-guzellik-kecioren": {
+"c": "Ankara",
+"f": "Hira Güzellik",
+"s": "Keçiören"
+},
 "his-pilates-besiktas": {
 "c": "İstanbul",
 "f": "His Pilates",
@@ -3174,10 +3374,25 @@
 "f": "Ilgın Süsin Pilates Studio",
 "s": "Bayraklı"
 },
+"ilke-bayan-kuaforu-yenimahalle": {
+"c": "Ankara",
+"f": "İlke Bayan Kuaförü",
+"s": "Yenimahalle"
+},
 "ilke-isitma-kombi-kart-tamiri-uskudar": {
 "c": "İstanbul",
 "f": "İlke&ısıtma Kombi Kart Tamiri",
 "s": "Üsküdar"
+},
+"ilkis-beauty-cubuk": {
+"c": "Ankara",
+"f": "İlkis Beauty",
+"s": "Çubuk"
+},
+"ilknur-guzellik-merkezi-sincan": {
+"c": "Ankara",
+"f": "İlknur Güzellik Merkezi",
+"s": "Sincan"
 },
 "ilknur-pilates-reformer-urla": {
 "c": "İzmir",
@@ -3228,6 +3443,11 @@
 "c": "İstanbul",
 "f": "IPF Pilates Arnavutköy",
 "s": "Arnavutköy"
+},
+"irem-demir-beauty-fit-club-vip-kecioren": {
+"c": "Ankara",
+"f": "İrem Demir Beauty Fit Club VİP",
+"s": "Keçiören"
 },
 "irem-dursun-pilates-studio-altindag": {
 "c": "Ankara",
@@ -3464,6 +3684,11 @@
 "f": "Kızıltepe Stüdio Arte Pilates",
 "s": "Kızıltepe"
 },
+"kizlarin-guzellik-merkezi-kahramankazan": {
+"c": "Ankara",
+"f": "Kızların Güzellik Merkezi",
+"s": "Kahramankazan"
+},
 "kocaeli-kombi-klima-servisi-izmit": {
 "c": "Kocaeli",
 "f": "Kocaeli Kombi Klima Servisi",
@@ -3554,10 +3779,25 @@
 "f": "Koza Stüdyo Reformer Pilates",
 "s": "Çukurova"
 },
+"kral-bakim-salonu-altindag": {
+"c": "Ankara",
+"f": "Kral Bakım Salonu",
+"s": "Altındağ"
+},
+"kuafor-omur-guzellik-salonu-altindag": {
+"c": "Ankara",
+"f": "Kuaför Ömür Güzellik Salonu",
+"s": "Altındağ"
+},
 "kubra-aydin-pilates-studio-sancaktepe": {
 "c": "İstanbul",
 "f": "Kübra Aydın Pilates Studio",
 "s": "Sancaktepe"
+},
+"kubra-duman-beauty-altindag": {
+"c": "Ankara",
+"f": "Kübra Duman Beauty",
+"s": "Altındağ"
 },
 "kubra-yuzbasioglu-pilates-meram": {
 "c": "Konya",
@@ -3649,6 +3889,11 @@
 "f": "Lauro Pilates",
 "s": "Yenimahalle"
 },
+"lavinya-kuafor-guzellik-salonu-altindag": {
+"c": "Ankara",
+"f": "Lavinya Kuaför Güzellik Salonu",
+"s": "Altındağ"
+},
 "le-marden-hotel-spa-kemer": {
 "c": "Antalya",
 "f": "Le Marden Hotel Spa",
@@ -3683,6 +3928,11 @@
 "c": "Eskişehir",
 "f": "Level Up Reformer Pilates",
 "s": "Tepebaşı"
+},
+"lewans-guzellik-etimesgut": {
+"c": "Ankara",
+"f": "Lewans Güzellik",
+"s": "Etimesgut"
 },
 "lexa-pilates-denizli-merkezefendi": {
 "c": "Denizli",
@@ -3729,6 +3979,11 @@
 "f": "Lila Pilates Stüdyo",
 "s": "Bahçelievler"
 },
+"lilith-guzellik-merkezi-akyurt": {
+"c": "Ankara",
+"f": "Lilith Güzellik Merkezi",
+"s": "Akyurt"
+},
 "lily-s-pilates-studio-sincan": {
 "c": "Ankara",
 "f": "Lily's Pilates Studio",
@@ -3773,6 +4028,11 @@
 "c": "Niğde",
 "f": "Litfit Clup Pilates-Ems Studıo",
 "s": "Niğde Merkez"
+},
+"livmed-batikent-yenimahalle": {
+"c": "Ankara",
+"f": "Livmed Batıkent",
+"s": "Yenimahalle"
 },
 "liya-pilates-sultangazi": {
 "c": "İstanbul",
@@ -3889,6 +4149,11 @@
 "f": "Luvias Pilates Stüdyo",
 "s": "Esenler"
 },
+"luxe-vip-guzellik-kecioren": {
+"c": "Ankara",
+"f": "Luxe Vip Güzellik",
+"s": "Keçiören"
+},
 "m2-pilates-studio-altieylul": {
 "c": "Balıkesir",
 "f": "M2 Pilates Studio",
@@ -3963,6 +4228,11 @@
 "c": "Kocaeli",
 "f": "Marten Pilates",
 "s": "İzmit"
+},
+"masal-guzellik-merkezi-elmadag": {
+"c": "Ankara",
+"f": "Masal Güzellik Merkezi",
+"s": "Elmadağ"
 },
 "masalasia-pilates-studio-serdivan": {
 "c": "Sakarya",
@@ -4079,6 +4349,16 @@
 "f": "Meli Balance Studio",
 "s": "Kepez"
 },
+"meliderm-epilasyon-guzellik-sincan": {
+"c": "Ankara",
+"f": "Meliderm Epilasyon Güzellik",
+"s": "Sincan"
+},
+"meliderm-guzellik-merkezi-kahramankazan": {
+"c": "Ankara",
+"f": "Meliderm Güzellik Merkezi",
+"s": "Kahramankazan"
+},
 "melike-ermis-pilates-studio-gebze": {
 "c": "Kocaeli",
 "f": "Melike Ermiş Pilates Studio",
@@ -4154,6 +4434,11 @@
 "f": "Merve Türker Muğla Pilates",
 "s": "Menteşe"
 },
+"meryem-karaca-beauty-etimesgut": {
+"c": "Ankara",
+"f": "Meryem Karaca Beauty",
+"s": "Etimesgut"
+},
 "meryem-polat-diyetisyen-haliliye": {
 "c": "Şanlıurfa",
 "f": "Meryem Polat Diyetisyen",
@@ -4163,6 +4448,21 @@
 "c": "Aydın",
 "f": "MGA Pilates Studio",
 "s": "Didim"
+},
+"mi-life-guzellik-salonu-cankaya": {
+"c": "Ankara",
+"f": "Mi Lıfe Güzellik Salonu",
+"s": "Çankaya"
+},
+"mia-life-elvankent-etimesgut": {
+"c": "Ankara",
+"f": "Mia Life Elvankent",
+"s": "Etimesgut"
+},
+"mia-life-guzellik-merkezi-yenimahalle": {
+"c": "Ankara",
+"f": "Mia Life Güzellik Merkezi |",
+"s": "Yenimahalle"
 },
 "mifit-fatih-pilates-kiztasi": {
 "c": "İstanbul",
@@ -4394,6 +4694,11 @@
 "f": "My Concept Pilates",
 "s": "Esenyurt"
 },
+"my-life-guzellik-salonu-kecioren": {
+"c": "Ankara",
+"f": "My Life Güzellik Salonu",
+"s": "Keçiören"
+},
 "my-pilates-akademi-izmit": {
 "c": "Kocaeli",
 "f": "MY Pilates Akademi",
@@ -4424,6 +4729,11 @@
 "f": "Naciye Akboğa Fizyoterapi",
 "s": "Körfez"
 },
+"nail-art-kazan-kahramankazan": {
+"c": "Ankara",
+"f": "Nail Art Kazan",
+"s": "Kahramankazan"
+},
 "nandita-pilates-studio-kadikoy": {
 "c": "İstanbul",
 "f": "Nandita Pilates Studio",
@@ -4453,6 +4763,11 @@
 "c": "Ankara",
 "f": "Natura Pilates Studio",
 "s": "Çankaya"
+},
+"naz-beauty-guzellik-salonu-sincan": {
+"c": "Ankara",
+"f": "Naz Beauty Güzellik Salonu",
+"s": "Sincan"
 },
 "naz-pilates-akademi-marmaris": {
 "c": "Muğla",
@@ -4508,6 +4823,11 @@
 "c": "İzmir",
 "f": "Nevâ Pilates",
 "s": "Konak"
+},
+"neva-estetik-mamak": {
+"c": "Ankara",
+"f": "Neva Estetik",
+"s": "Mamak"
 },
 "neva-pilates-club-aysenaz-bagcilar": {
 "c": "İstanbul",
@@ -4569,6 +4889,11 @@
 "f": "Nirvana Pilates",
 "s": "Yunusemre"
 },
+"nisa-guzellik-merkezi-etimesgut": {
+"c": "Ankara",
+"f": "Nisa Güzellik Merkezi",
+"s": "Etimesgut"
+},
 "nisa-pilates-studyo-bandirma": {
 "c": "Balıkesir",
 "f": "Nisa Pilates Stüdyo",
@@ -4583,6 +4908,11 @@
 "c": "Konya",
 "f": "Nitya Yoga Pilates Studio",
 "s": "Selçuklu"
+},
+"nk-beauty-center-polatli": {
+"c": "Ankara",
+"f": "Nk Beauty Center",
+"s": "Polatlı"
 },
 "nka-pilates-osmangazi": {
 "c": "Bursa",
@@ -4618,6 +4948,11 @@
 "c": "İstanbul",
 "f": "Nokta Pilates Studıo",
 "s": "Fatih"
+},
+"nora-beauty-house-sincan": {
+"c": "Ankara",
+"f": "Nora Beauty House",
+"s": "Sincan"
 },
 "nora-fizyoterapi-pilates-bagcilar": {
 "c": "İstanbul",
@@ -4659,6 +4994,11 @@
 "f": "Novelty Pilates",
 "s": "Atakum"
 },
+"nry-lazer-epilasyon-guzellik-sincan": {
+"c": "Ankara",
+"f": "Nry Lazer Epilasyon Güzellik",
+"s": "Sincan"
+},
 "ns-pilates-studio-buyukcekmece": {
 "c": "İstanbul",
 "f": "NS Pilates Studio",
@@ -4693,6 +5033,11 @@
 "c": "İstanbul",
 "f": "Nurgül Öztürk Pilates Studio",
 "s": "Bahçelievler"
+},
+"nurhan-sincan": {
+"c": "Ankara",
+"f": "Nurhan",
+"s": "Sincan"
 },
 "nykos-pt-studio-pamukkale": {
 "c": "Denizli",
@@ -4819,6 +5164,11 @@
 "f": "Özay Fit Pilates | Reformer",
 "s": "Efeler"
 },
+"ozden-tokmak-guzellik-salonu-mamak": {
+"c": "Ankara",
+"f": "Özden Tokmak Güzellik Salonu",
+"s": "Mamak"
+},
 "ozel-saglik-meslek-hizmet-tokat-merkez": {
 "c": "Tokat",
 "f": "Özel Sağlık Meslek Hizmet",
@@ -4833,6 +5183,11 @@
 "c": "Gaziantep",
 "f": "Özge Aslan Yoga Pilates",
 "s": "Şehitkamil"
+},
+"ozge-cakmak-beauty-mamak": {
+"c": "Ankara",
+"f": "Özge Çakmak Beauty",
+"s": "Mamak"
 },
 "ozge-pilates-studio-isparta-merkez": {
 "c": "Isparta",
@@ -4853,6 +5208,11 @@
 "c": "Balıkesir",
 "f": "Özlem Görgü Pilates Studio",
 "s": "Bandırma"
+},
+"ozlem-guzellik-salonu-ozlem-sincan": {
+"c": "Ankara",
+"f": "Özlem Güzellik Salonu Özlem",
+"s": "Sincan"
 },
 "ozlem-yigit-studio-bafra": {
 "c": "Samsun",
@@ -4889,6 +5249,11 @@
 "f": "Paola Pilates Studio",
 "s": "Efeler"
 },
+"parla-guzellik-polatli-polatli": {
+"c": "Ankara",
+"f": "Parla Güzellik Polatlı",
+"s": "Polatlı"
+},
 "parla-klima-arnavutkoy": {
 "c": "İstanbul",
 "f": "Parla Klima",
@@ -4903,6 +5268,11 @@
 "c": "İzmir",
 "f": "Parla Pilates Stüdyo İzmir",
 "s": "Konak"
+},
+"parlalife-guzellik-estetik-altindag": {
+"c": "Ankara",
+"f": "Parlalife Güzellik & Estetik",
+"s": "Altındağ"
 },
 "pasa-isi-market-gaziosmanpasa": {
 "c": "İstanbul",
@@ -4939,6 +5309,11 @@
 "f": "Payamyogapilates",
 "s": "Artuklu"
 },
+"pelin-karaduman-guzellik-yenimahalle": {
+"c": "Ankara",
+"f": "Pelin Karaduman Güzellik",
+"s": "Yenimahalle"
+},
 "pelin-tek-studio-buyukcekmece": {
 "c": "İstanbul",
 "f": "Pelin Tek Studio",
@@ -4958,6 +5333,11 @@
 "c": "Ankara",
 "f": "Peony Pilates Studio",
 "s": "Çankaya"
+},
+"pera-guzellik-ve-kuafor-salonu-mamak": {
+"c": "Ankara",
+"f": "Pera Güzellik ve Kuaför Salonu",
+"s": "Mamak"
 },
 "pera-pilates-studio-mudanya": {
 "c": "Bursa",
@@ -5394,6 +5774,11 @@
 "f": "Pilatopia Pilates Studio",
 "s": "Pendik"
 },
+"pinar-aslan-guzellik-salonu-kahramankazan": {
+"c": "Ankara",
+"f": "Pınar Aslan Güzellik Salonu",
+"s": "Kahramankazan"
+},
 "pink-blue-pilates-studyosu-mezitli": {
 "c": "Mersin",
 "f": "Pink Blue Pilates Stüdyosu",
@@ -5423,6 +5808,16 @@
 "c": "Kırıkkale",
 "f": "Pnr Fit Studio",
 "s": "Kırıkkale Merkez"
+},
+"pnr-guzellik-salonu-etimesgut": {
+"c": "Ankara",
+"f": "PNR Güzellik Salonu",
+"s": "Etimesgut"
+},
+"podium-hair-club-yenimahalle": {
+"c": "Ankara",
+"f": "Podium Hair Club",
+"s": "Yenimahalle"
 },
 "point-pilates-yalova-merkez": {
 "c": "Yalova",
@@ -5488,6 +5883,11 @@
 "c": "İstanbul",
 "f": "Poz Pilates Studio Sultangazi",
 "s": "Sultangazi"
+},
+"prenses-beauty-lounge-sincan-sincan": {
+"c": "Ankara",
+"f": "Prenses Beauty Lounge Sincan",
+"s": "Sincan"
 },
 "pro-fit-pilates-efeler": {
 "c": "Aydın",
@@ -5633,6 +6033,16 @@
 "c": "Ankara",
 "f": "Reviva Pilates Studio",
 "s": "Gölbaşı"
+},
+"reyhan-ulger-guzellik-salonu-etimesgut": {
+"c": "Ankara",
+"f": "Reyhan Ülger Güzellik Salonu",
+"s": "Etimesgut"
+},
+"reyya-beauty-polatli": {
+"c": "Ankara",
+"f": "Reyya Beauty",
+"s": "Polatlı"
 },
 "rima-fit-karesi": {
 "c": "Balıkesir",
@@ -5869,6 +6279,11 @@
 "f": "Selfit Pilates Studio",
 "s": "Eyüpsultan"
 },
+"selin-barun-nails-beauty-kahramankazan": {
+"c": "Ankara",
+"f": "Selin Barun Nails&beauty",
+"s": "Kahramankazan"
+},
 "selin-ceren-kalli-reformer-cukurova": {
 "c": "Adana",
 "f": "Selin Ceren Kalli Reformer",
@@ -5979,6 +6394,11 @@
 "f": "Setbaşı Pilates Salonu Tuğba",
 "s": "Osmangazi̇"
 },
+"sevda-yigit-kas-tasarim-cankaya": {
+"c": "Ankara",
+"f": "Sevda Yiğit Kaş Tasarım",
+"s": "Çankaya"
+},
 "seven-training-pilates-studio-maltepe": {
 "c": "İstanbul",
 "f": "Seven Training Pilates Studio",
@@ -5998,6 +6418,11 @@
 "c": "İstanbul",
 "f": "Sevgi Can Pilates Studyo",
 "s": "Üsküdar"
+},
+"sevgi-guzellik-salonu-kecioren": {
+"c": "Ankara",
+"f": "Sevgi Güzellik Salonu",
+"s": "Keçiören"
 },
 "sevgi-pilates-studio-amasya-merkez": {
 "c": "Amasya",
@@ -6074,6 +6499,11 @@
 "f": "Sibel Aşkın Boran Pilates",
 "s": "Simav"
 },
+"siesta-guzellik-merkezi-altindag": {
+"c": "Ankara",
+"f": "Siesta Güzellik Merkezi",
+"s": "Altındağ"
+},
 "sigma-pilates-studio-bahcelievler": {
 "c": "İstanbul",
 "f": "Sigma Pilates Studio",
@@ -6119,10 +6549,20 @@
 "f": "Sincan Ata Teknik Kombi",
 "s": "Sincan"
 },
+"sincan-monalisa-guzellik-sincan": {
+"c": "Ankara",
+"f": "Sincan Monalisa Güzellik",
+"s": "Sincan"
+},
 "sinem-karadagli-pilates-studio-merkez": {
 "c": "Karabük",
 "f": "Sinem Karadağlı Pilates Studio",
 "s": "Merkez"
+},
+"sinemce-guzellik-merkezi-etimesgut": {
+"c": "Ankara",
+"f": "Sinemce Güzellik Merkezi",
+"s": "Etimesgut"
 },
 "sinerji-adalet-saglikli-yasam-denizli-merkezefendi": {
 "c": "Denizli",
@@ -6153,6 +6593,11 @@
 "c": "İstanbul",
 "f": "Şişli Kombi Klima Beyaz Eşya",
 "s": "Şişli"
+},
+"siya-guzellik-merkezi-by-polatli": {
+"c": "Ankara",
+"f": "Siya Güzellik Merkezi By",
+"s": "Polatlı"
 },
 "siyu-pilates-studyosu-seyhan": {
 "c": "Adana",
@@ -6454,6 +6899,11 @@
 "f": "Stüdyoon",
 "s": "Muratpaşa"
 },
+"su-guzellik-salonu-kecioren": {
+"c": "Ankara",
+"f": "Su Güzellik Salonu",
+"s": "Keçiören"
+},
 "su-pilates-yoga-studio-kusadasi": {
 "c": "Aydın",
 "f": "Su Pilates & Yoga Studıo",
@@ -6468,6 +6918,11 @@
 "c": "Diyarbakır",
 "f": "Sude Pilates Studio Diyarbakır",
 "s": "Bağlar"
+},
+"sudem-guzellik-merkezi-cankaya": {
+"c": "Ankara",
+"f": "Sudem Güzellik Merkezi",
+"s": "Çankaya"
 },
 "sukha-yoga-yesilyurt": {
 "c": "Malatya",
@@ -6719,10 +7174,25 @@
 "f": "Tuba Yıldız Pilates Salonu",
 "s": "İpekyolu"
 },
+"tugba-toraman-guzellik-etlik-kecioren": {
+"c": "Ankara",
+"f": "Tuğba Toraman Güzellik | Etlik",
+"s": "Keçiören"
+},
 "tugce-palta-pilates-studyo-canakkale-merkez": {
 "c": "Çanakkale",
 "f": "Tuğçe Palta Pilates Stüdyo",
 "s": "Çanakkale Merkez"
+},
+"tugya-guzellik-merkezi-polatli": {
+"c": "Ankara",
+"f": "Tuğya Güzellik Merkezi",
+"s": "Polatlı"
+},
+"turkan-guler-guzellik-salonu-kecioren": {
+"c": "Ankara",
+"f": "Türkan Güler Güzellik Salonu",
+"s": "Keçiören"
 },
 "tusem-lady-fit-pilates-salonu-artuklu": {
 "c": "Mardin",
@@ -6849,6 +7319,16 @@
 "f": "Vela Pilates Stüdyo",
 "s": "Karamürsel"
 },
+"velonia-guzellik-merkezi-mamak": {
+"c": "Ankara",
+"f": "Velonia Güzellik Merkezi",
+"s": "Mamak"
+},
+"velora-kuafor-etimesgut": {
+"c": "Ankara",
+"f": "Velora Kuaför",
+"s": "Etimesgut"
+},
 "vemfit-kumluca": {
 "c": "Antalya",
 "f": "Vemfit",
@@ -6949,6 +7429,11 @@
 "f": "Wo Club",
 "s": "Odunpazarı"
 },
+"women-s-c-guzellik-kecioren": {
+"c": "Ankara",
+"f": "Women S.C Güzellik",
+"s": "Keçiören"
+},
 "xtreme-pilates-yahsihan": {
 "c": "Kırıkkale",
 "f": "Xtreme Pilates",
@@ -6989,6 +7474,11 @@
 "f": "Yeni Bir Ben Pilates",
 "s": "Gölbaşı"
 },
+"yesim-alimci-guzellik-merkezi-mamak": {
+"c": "Ankara",
+"f": "Yeşim Alımcı Güzellik Merkezi",
+"s": "Mamak"
+},
 "yildirim-kombi-tesisat-cankaya": {
 "c": "Ankara",
 "f": "Yıldırım Kombi Tesisat",
@@ -7019,6 +7509,11 @@
 "f": "YK Pilates Studio",
 "s": "Gölcük"
 },
+"yliz-guzellik-salonu-kecioren": {
+"c": "Ankara",
+"f": "Yliz Güzellik Salonu",
+"s": "Keçiören"
+},
 "yoga-and-pilates-studio-konyaalti": {
 "c": "Antalya",
 "f": "Yoga And Pilates Studio",
@@ -7033,6 +7528,11 @@
 "c": "Konya",
 "f": "Yogavia",
 "s": "Ereğli"
+},
+"yolcan-guzellik-salonu-yenimahalle": {
+"c": "Ankara",
+"f": "Yolcan Güzellik Salonu",
+"s": "Yenimahalle"
 },
 "yop-yelda-ozcan-pilates-elazig-merkez": {
 "c": "Elazığ",
@@ -7083,6 +7583,11 @@
 "c": "Elazığ",
 "f": "Zellfit Pilates Reformer",
 "s": "Elazığ Merkez"
+},
+"zen-guzellik-kuafor-kecioren": {
+"c": "Ankara",
+"f": "Zen Güzellik Kuaför",
+"s": "Keçiören"
 },
 "zen-pilates-studio-gebze": {
 "c": "Kocaeli",
@@ -7139,10 +7644,20 @@
 "f": "Zeynep Binici Fizyoterapi",
 "s": "Arnavutköy"
 },
+"zeynep-koksal-guzellik-merkezi-mamak": {
+"c": "Ankara",
+"f": "Zeynep Köksal Güzellik Merkezi",
+"s": "Mamak"
+},
 "zeynep-naz-pilates-studio-selcuklu": {
 "c": "Konya",
 "f": "Zeynep Naz Pilates Studio",
 "s": "Selçuklu"
+},
+"zeynep-rasa-beauty-and-hair-cubuk": {
+"c": "Ankara",
+"f": "Zeynep Raşa Beauty And Hair",
+"s": "Çubuk"
 },
 "zg-pilates-studio-cankaya": {
 "c": "Ankara",
